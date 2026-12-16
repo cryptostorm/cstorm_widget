@@ -2,8 +2,8 @@
 set -euo pipefail
 
 SRC=/home/bob/stunnel-5.82
-SSL=/home/bob/openssl-4.0.3-win32
-STAGE=/home/bob/stunnel-5.82-win32-msvcrt-openssl403-test
+SSL=/home/bob/openssl-4.1.1-win32
+STAGE=/home/bob/stunnel-5.82-win32-msvcrt-openssl411-test
 
 cd "$SRC"
 
