@@ -24,6 +24,19 @@ ERR_AUTH_FAIL
   Dutch = Autorisatie mislukt
   Finnish = Valtuutus epäonnistui
   Spanish = Error de autorización
+  Polish = Autoryzacja nie powiodła się
+  Hindi = प्राधिकरण विफल रहा
+  Norwegian = Autorisasjon mislyktes
+  Czech = Autorizace se nezdařila
+  Turkish = Yetkilendirme başarısız oldu
+  Danish = Autorisation mislykkedes
+  Serbian (Latin) = Autorizacija nije uspela
+  Greek = Η εξουσιοδότηση απέτυχε
+  Ukrainian = Помилка авторизації
+  Portuguese (Brazil) = Falha na autorização
+  Hebrew = האימות נכשל
+  Bulgarian = Неуспешна авторизация
+  Hungarian = A jogosultság ellenőrzése sikertelen
 
 ERR_AUTO_CONNECT
   English = Autoconnect disabled due to error. Re-enable it in Options.
@@ -39,6 +52,19 @@ ERR_AUTO_CONNECT
   Dutch = Automatisch verbinden is uitgeschakeld vanwege een fout. Schakel dit opnieuw in bij Opties.
   Finnish = Automaattinen yhdistäminen poistettiin käytöstä virheen vuoksi. Ota se uudelleen käyttöön asetuksista.
   Spanish = Conexión automática desactivada debido a un error. Vuelva a activarla en Opciones.
+  Polish = Automatyczne łączenie wyłączono z powodu błędu. Włącz je ponownie w Opcjach.
+  Hindi = त्रुटि के कारण स्वचालित कनेक्शन बंद कर दिया गया है। इसे विकल्पों में फिर से चालू करें।
+  Norwegian = Automatisk tilkobling ble deaktivert på grunn av en feil. Aktiver den igjen i Innstillinger.
+  Czech = Automatické připojení bylo vypnuto kvůli chybě. Znovu je zapněte v Možnostech.
+  Turkish = Bir hata nedeniyle otomatik bağlantı devre dışı bırakıldı. Seçenekler bölümünden yeniden etkinleştirin.
+  Danish = Automatisk forbindelse er deaktiveret på grund af en fejl. Aktivér den igen i Indstillinger.
+  Serbian (Latin) = Automatsko povezivanje je isključeno zbog greške. Ponovo ga uključite u Opcijama.
+  Greek = Η αυτόματη σύνδεση απενεργοποιήθηκε λόγω σφάλματος. Ενεργοποιήστε την ξανά στις Επιλογές.
+  Ukrainian = Автоматичне підключення вимкнено через помилку. Увімкніть його знову в параметрах.
+  Portuguese (Brazil) = A conexão automática foi desativada devido a um erro. Reative-a em Opções.
+  Hebrew = החיבור האוטומטי הושבת עקב שגיאה. יש להפעיל אותו מחדש באפשרויות.
+  Bulgarian = Автоматичното свързване е изключено поради грешка. Включете го отново в Настройки.
+  Hungarian = Hiba miatt az automatikus csatlakozás letiltva. Engedélyezze újra a Beállításokban.
 
 ERR_TOKEN_EXPIRED
   English = Your access token has expired
@@ -54,6 +80,19 @@ ERR_TOKEN_EXPIRED
   Dutch = Uw toegangstoken is verlopen
   Finnish = Käyttötunnuksesi on vanhentunut
   Spanish = Su token de acceso ha caducado
+  Polish = Twój token dostępu wygasł
+  Hindi = आपके एक्सेस टोकन की वैधता समाप्त हो गई है
+  Norwegian = Tilgangstokenet ditt har utløpt
+  Czech = Platnost vašeho přístupového tokenu vypršela
+  Turkish = Erişim belirtecinizin süresi doldu
+  Danish = Dit adgangstoken er udløbet
+  Serbian (Latin) = Vaš pristupni token je istekao
+  Greek = Το διακριτικό πρόσβασής σας έχει λήξει
+  Ukrainian = Термін дії вашого токена доступу минув
+  Portuguese (Brazil) = Seu token de acesso expirou
+  Hebrew = תוקף אסימון הגישה שלך פג
+  Bulgarian = Вашият токен за достъп е с изтекъл срок
+  Hungarian = A hozzáférési tokenje lejárt
 
 ERR_MAX_SESSIONS
   English = Maximum sessions reached for that access token
@@ -69,6 +108,19 @@ ERR_MAX_SESSIONS
   Dutch = Maximumaantal sessies bereikt voor dit toegangstoken
   Finnish = Tämän käyttötunnuksen enimmäisistuntomäärä on saavutettu
   Spanish = Se ha alcanzado el número máximo de sesiones para ese token de acceso
+  Polish = Osiągnięto maksymalną liczbę sesji dla tego tokena dostępu
+  Hindi = इस एक्सेस टोकन के लिए सत्रों की अधिकतम संख्या पूरी हो गई है
+  Norwegian = Maksimalt antall økter for dette tilgangstokenet er nådd
+  Czech = Byl dosažen maximální počet relací pro tento přístupový token
+  Turkish = Bu erişim belirteci için azami oturum sayısına ulaşıldı
+  Danish = Maksimalt antal sessioner for dette adgangstoken er nået
+  Serbian (Latin) = Dostignut je maksimalan broj sesija za taj pristupni token
+  Greek = Συμπληρώθηκε ο μέγιστος αριθμός συνεδριών για αυτό το διακριτικό πρόσβασης
+  Ukrainian = Досягнуто максимальної кількості сеансів для цього токена доступу
+  Portuguese (Brazil) = Número máximo de sessões atingido para esse token de acesso
+  Hebrew = הגעת למספר המרבי של חיבורים עבור אסימון גישה זה
+  Bulgarian = Достигнат е максималният брой сесии за този токен за достъп
+  Hungarian = Elérte az ehhez a hozzáférési tokenhez tartozó munkamenetek maximális számát
 
 ERR_RESOLVE
   English = Cannot resolve hostname
@@ -84,6 +136,19 @@ ERR_RESOLVE
   Dutch = Kan hostnaam niet oplossen
   Finnish = Isäntänimeä ei voi selvittää
   Spanish = No se puede resolver el nombre de host
+  Polish = Nie można rozpoznać nazwy hosta
+  Hindi = होस्टनाम का समाधान नहीं हो सका
+  Norwegian = Kan ikke slå opp vertsnavnet
+  Czech = Nelze přeložit název hostitele
+  Turkish = Ana bilgisayar adı çözümlenemiyor
+  Danish = Kan ikke slå værtsnavnet op
+  Serbian (Latin) = Nije moguće razrešiti ime hosta
+  Greek = Αδυναμία επίλυσης ονόματος κεντρικού υπολογιστή
+  Ukrainian = Не вдалося визначити IP-адресу за іменем хоста
+  Portuguese (Brazil) = Não foi possível resolver o nome do host
+  Hebrew = לא ניתן לפתור את שם המארח
+  Bulgarian = Името на хоста не може да бъде разрешено
+  Hungarian = A gépnév nem oldható fel
 
 ERR_OPEN
   English = Can't open
@@ -99,6 +164,19 @@ ERR_OPEN
   Dutch = Kan niet openen
   Finnish = Ei voi avata
   Spanish = No se puede abrir
+  Polish = Nie można otworzyć
+  Hindi = खोल नहीं सकते
+  Norwegian = Kan ikke åpne
+  Czech = Nelze otevřít
+  Turkish = Açılamıyor
+  Danish = Kan ikke åbne
+  Serbian (Latin) = Nije moguće otvoriti
+  Greek = Αδυναμία ανοίγματος
+  Ukrainian = Не вдалося відкрити
+  Portuguese (Brazil) = Não foi possível abrir
+  Hebrew = לא ניתן לפתוח
+  Bulgarian = Не може да се отвори
+  Hungarian = Nem lehet megnyitni
 
 ERR_WRITE
   English = Can't write to
@@ -114,6 +192,19 @@ ERR_WRITE
   Dutch = Kan niet schrijven naar
   Finnish = Ei voi kirjoittaa kohteeseen
   Spanish = No se puede escribir en
+  Polish = Nie można zapisać do
+  Hindi = इसमें लिख नहीं सकते
+  Norwegian = Kan ikke skrive til
+  Czech = Nelze zapisovat do
+  Turkish = Şuraya yazılamıyor
+  Danish = Kan ikke skrive til
+  Serbian (Latin) = Nije moguće upisati u
+  Greek = Αδυναμία εγγραφής σε
+  Ukrainian = Не вдалося записати в
+  Portuguese (Brazil) = Não foi possível gravar em
+  Hebrew = לא ניתן לכתוב אל
+  Bulgarian = Не може да се записва в
+  Hungarian = Nem lehet írni ide:
 
 ERR_CONNECT_GENERIC
   English = Connected with errors
@@ -129,6 +220,19 @@ ERR_CONNECT_GENERIC
   Dutch = Verbonden met fouten
   Finnish = Yhdistetty virheiden kanssa
   Spanish = Conectado con errores
+  Polish = Połączono z błędami
+  Hindi = त्रुटियों के साथ कनेक्ट हुआ
+  Norwegian = Tilkoblet med feil
+  Czech = Připojeno s chybami
+  Turkish = Hatalarla bağlanıldı
+  Danish = Forbundet med fejl
+  Serbian (Latin) = Povezano uz greške
+  Greek = Σύνδεση με σφάλματα
+  Ukrainian = Підключено з помилками
+  Portuguese (Brazil) = Conectado com erros
+  Hebrew = החיבור הצליח עם שגיאות
+  Bulgarian = Свързано с грешки
+  Hungarian = Csatlakozva, hibákkal
 
 ERR_CREATE
   English = Cannot create file
@@ -144,6 +248,19 @@ ERR_CREATE
   Dutch = Kan bestand niet maken
   Finnish = Tiedostoa ei voi luoda
   Spanish = No se puede crear el archivo
+  Polish = Nie można utworzyć pliku
+  Hindi = फ़ाइल नहीं बना सकते
+  Norwegian = Kan ikke opprette fil
+  Czech = Nelze vytvořit soubor
+  Turkish = Dosya oluşturulamıyor
+  Danish = Kan ikke oprette fil
+  Serbian (Latin) = Nije moguće kreirati datoteku
+  Greek = Αδυναμία δημιουργίας αρχείου
+  Ukrainian = Не вдалося створити файл
+  Portuguese (Brazil) = Não foi possível criar o arquivo
+  Hebrew = לא ניתן ליצור קובץ
+  Bulgarian = Не може да се създаде файл
+  Hungarian = Nem lehet létrehozni a fájlt
 
 ERR_DOWNLOAD
   English = Could not download
@@ -159,6 +276,19 @@ ERR_DOWNLOAD
   Dutch = Kon niet downloaden
   Finnish = Lataus epäonnistui
   Spanish = No se pudo descargar
+  Polish = Nie udało się pobrać
+  Hindi = डाउनलोड नहीं हो सका
+  Norwegian = Kunne ikke laste ned
+  Czech = Stažení se nezdařilo
+  Turkish = İndirilemedi
+  Danish = Kunne ikke downloade
+  Serbian (Latin) = Preuzimanje nije uspelo
+  Greek = Η λήψη απέτυχε
+  Ukrainian = Не вдалося завантажити
+  Portuguese (Brazil) = Não foi possível baixar
+  Hebrew = ההורדה נכשלה
+  Bulgarian = Изтеглянето е неуспешно
+  Hungarian = A letöltés sikertelen
 
 ERR_NO_FREE_PORT
   English = Cannot find free port
@@ -174,6 +304,19 @@ ERR_NO_FREE_PORT
   Dutch = Kan geen vrije poort vinden
   Finnish = Vapaata porttia ei löydy
   Spanish = No se puede encontrar un puerto libre
+  Polish = Nie można znaleźć wolnego portu
+  Hindi = खाली पोर्ट नहीं मिल सका
+  Norwegian = Finner ingen ledig port
+  Czech = Nelze najít volný port
+  Turkish = Boş port bulunamıyor
+  Danish = Kan ikke finde en ledig port
+  Serbian (Latin) = Nije moguće pronaći slobodan port
+  Greek = Δεν βρέθηκε διαθέσιμη θύρα
+  Ukrainian = Не вдалося знайти вільний порт
+  Portuguese (Brazil) = Não foi possível encontrar uma porta livre
+  Hebrew = לא נמצאה יציאה פנויה
+  Bulgarian = Не може да се намери свободен порт
+  Hungarian = Nem található szabad port
 
 ERR_MISSING_SSH_EXE
   English = Missing SSH tunnel executable
@@ -189,6 +332,19 @@ ERR_MISSING_SSH_EXE
   Dutch = Uitvoerbaar bestand voor SSH-tunnel ontbreekt
   Finnish = SSH-tunnelin suoritustiedosto puuttuu
   Spanish = Falta el ejecutable del túnel SSH
+  Polish = Brak pliku wykonywalnego tunelu SSH
+  Hindi = SSH टनल की निष्पादन योग्य फ़ाइल नहीं मिली
+  Norwegian = Kjørbar fil for SSH-tunnelen mangler
+  Czech = Chybí spustitelný soubor tunelu SSH
+  Turkish = SSH tünelinin çalıştırılabilir dosyası eksik
+  Danish = Den eksekverbare fil til SSH-tunnelen mangler
+  Serbian (Latin) = Nedostaje izvršna datoteka SSH tunela
+  Greek = Λείπει το εκτελέσιμο αρχείο της σήραγγας SSH
+  Ukrainian = Відсутній виконуваний файл тунелю SSH
+  Portuguese (Brazil) = Executável do túnel SSH ausente
+  Hebrew = קובץ ההפעלה של מנהרת SSH חסר
+  Bulgarian = Липсва изпълнимият файл за SSH тунела
+  Hungarian = Hiányzik az SSH-alagút futtatható fájlja
 
 ERR_MISSING_SSH_TARGET
   English = Missing SSH tunnel target
@@ -204,6 +360,19 @@ ERR_MISSING_SSH_TARGET
   Dutch = Doel voor SSH-tunnel ontbreekt
   Finnish = SSH-tunnelin kohde puuttuu
   Spanish = Falta el destino del túnel SSH
+  Polish = Brak celu tunelu SSH
+  Hindi = SSH टनल का गंतव्य नहीं दिया गया है
+  Norwegian = Mål for SSH-tunnelen mangler
+  Czech = Chybí cíl tunelu SSH
+  Turkish = SSH tünelinin hedefi eksik
+  Danish = Mål for SSH-tunnelen mangler
+  Serbian (Latin) = Nedostaje odredište SSH tunela
+  Greek = Λείπει ο προορισμός της σήραγγας SSH
+  Ukrainian = Не вказано ціль тунелю SSH
+  Portuguese (Brazil) = Destino do túnel SSH ausente
+  Hebrew = יעד מנהרת SSH חסר
+  Bulgarian = Липсва целта на SSH тунела
+  Hungarian = Hiányzik az SSH-alagút célja
 
 ERR_INVALID_SOCKS_IP
   English = Invalid IP specified for SOCKS proxy
@@ -219,6 +388,19 @@ ERR_INVALID_SOCKS_IP
   Dutch = Ongeldig IP-adres opgegeven voor SOCKS-proxy
   Finnish = SOCKS-välityspalvelimelle annettu IP-osoite ei kelpaa
   Spanish = IP no válida especificada para el proxy SOCKS
+  Polish = Nieprawidłowy adres IP serwera proxy SOCKS
+  Hindi = SOCKS प्रॉक्सी के लिए अमान्य IP पता दिया गया है
+  Norwegian = Ugyldig IP-adresse for SOCKS-proxy
+  Czech = Neplatná IP adresa proxy SOCKS
+  Turkish = SOCKS proxy için geçersiz IP adresi belirtildi
+  Danish = Ugyldig IP-adresse angivet for SOCKS-proxy
+  Serbian (Latin) = Navedena je nevažeća IP adresa SOCKS proksija
+  Greek = Καθορίστηκε μη έγκυρη διεύθυνση IP για τον διακομιστή μεσολάβησης SOCKS
+  Ukrainian = Указано недійсну IP-адресу проксі SOCKS
+  Portuguese (Brazil) = Endereço IP inválido especificado para o proxy SOCKS
+  Hebrew = צוינה כתובת IP לא חוקית עבור שרת פרוקסי SOCKS
+  Bulgarian = Посочен е невалиден IP адрес за SOCKS прокси
+  Hungarian = Érvénytelen IP-cím lett megadva a SOCKS-proxyhoz
 
 ERR_INVALID_SOCKS_PORT
   English = Invalid SOCKS port
@@ -234,6 +416,19 @@ ERR_INVALID_SOCKS_PORT
   Dutch = Ongeldige SOCKS-poort
   Finnish = Virheellinen SOCKS-portti
   Spanish = Puerto SOCKS no válido
+  Polish = Nieprawidłowy port SOCKS
+  Hindi = अमान्य SOCKS पोर्ट
+  Norwegian = Ugyldig SOCKS-port
+  Czech = Neplatný port SOCKS
+  Turkish = Geçersiz SOCKS portu
+  Danish = Ugyldig SOCKS-port
+  Serbian (Latin) = Nevažeći SOCKS port
+  Greek = Μη έγκυρη θύρα SOCKS
+  Ukrainian = Недійсний порт SOCKS
+  Portuguese (Brazil) = Porta SOCKS inválida
+  Hebrew = יציאת SOCKS לא חוקית
+  Bulgarian = Невалиден SOCKS порт
+  Hungarian = Érvénytelen SOCKS-port
 
 ERR_INVALID_TOKEN1
   English = Token does not appear to be valid
@@ -249,6 +444,19 @@ ERR_INVALID_TOKEN1
   Dutch = Token lijkt niet geldig te zijn
   Finnish = Tunnus ei vaikuta kelvolliselta
   Spanish = El token no parece ser válido
+  Polish = Token wydaje się nieprawidłowy
+  Hindi = टोकन मान्य नहीं लगता
+  Norwegian = Tokenet ser ikke ut til å være gyldig
+  Czech = Token se zdá být neplatný
+  Turkish = Belirteç geçerli görünmüyor
+  Danish = Tokenet ser ikke ud til at være gyldigt
+  Serbian (Latin) = Token izgleda nevažeći
+  Greek = Το διακριτικό δεν φαίνεται να είναι έγκυρο
+  Ukrainian = Схоже, токен недійсний
+  Portuguese (Brazil) = O token não parece ser válido
+  Hebrew = נראה שהאסימון אינו תקף
+  Bulgarian = Токенът изглежда невалиден
+  Hungarian = A token érvénytelennek tűnik
 
 ERR_INVALID_TOKEN2
   English = (Note that tokens include the dashes)
@@ -264,6 +472,19 @@ ERR_INVALID_TOKEN2
   Dutch = (Let op: tokens bevatten ook de streepjes)
   Finnish = (Huomaa, että tunnukset sisältävät myös väliviivat)
   Spanish = (Tenga en cuenta que los tokens incluyen los guiones)
+  Polish = (Pamiętaj, że token zawiera myślniki)
+  Hindi = (ध्यान दें कि टोकन में डैश भी शामिल हैं)
+  Norwegian = (Merk at tokenet inkluderer bindestrekene)
+  Czech = (Upozorňujeme, že token obsahuje pomlčky)
+  Turkish = (Belirteçlerin kısa çizgileri de içerdiğini unutmayın)
+  Danish = (Bemærk, at tokenet indeholder bindestregerne)
+  Serbian (Latin) = (Imajte na umu da tokeni sadrže i crtice)
+  Greek = (Σημειώστε ότι τα διακριτικά περιλαμβάνουν τις παύλες)
+  Ukrainian = (Зверніть увагу, що токени містять дефіси)
+  Portuguese (Brazil) = (Observe que os tokens incluem os hífens)
+  Hebrew = (יש לשים לב שהאסימונים כוללים את המקפים)
+  Bulgarian = (Имайте предвид, че токените включват тиретата)
+  Hungarian = (A tokenek a kötőjeleket is tartalmazzák)
 
 ERR_KILLSWITCH_EXPORT
   English = Failed to export rules:
@@ -279,6 +500,19 @@ ERR_KILLSWITCH_EXPORT
   Dutch = Regels exporteren mislukt:
   Finnish = Sääntöjen vienti epäonnistui:
   Spanish = Error al exportar las reglas:
+  Polish = Nie udało się wyeksportować reguł:
+  Hindi = नियम निर्यात नहीं हो सके:
+  Norwegian = Kunne ikke eksportere regler:
+  Czech = Nepodařilo se exportovat pravidla:
+  Turkish = Kurallar dışa aktarılamadı:
+  Danish = Kunne ikke eksportere regler:
+  Serbian (Latin) = Izvoz pravila nije uspeo:
+  Greek = Αποτυχία εξαγωγής κανόνων:
+  Ukrainian = Не вдалося експортувати правила:
+  Portuguese (Brazil) = Falha ao exportar as regras:
+  Hebrew = ייצוא הכללים נכשל:
+  Bulgarian = Неуспешно експортиране на правилата:
+  Hungarian = A szabályok exportálása sikertelen:
 
 ERR_KILLSWITCH_FW_TOGGLE
   English = Failed to toggle firewall rule
@@ -294,6 +528,19 @@ ERR_KILLSWITCH_FW_TOGGLE
   Dutch = Firewallregel schakelen mislukt
   Finnish = Palomuurisäännön vaihtaminen epäonnistui
   Spanish = Error al cambiar el estado de la regla del cortafuegos
+  Polish = Nie udało się zmienić stanu reguły zapory
+  Hindi = फ़ायरवॉल नियम की स्थिति नहीं बदली जा सकी
+  Norwegian = Kunne ikke endre status for brannmurregelen
+  Czech = Nepodařilo se změnit stav pravidla brány firewall
+  Turkish = Güvenlik duvarı kuralının durumu değiştirilemedi
+  Danish = Kunne ikke ændre firewallreglens tilstand
+  Serbian (Latin) = Promena stanja pravila zaštitnog zida nije uspela
+  Greek = Αποτυχία αλλαγής κατάστασης κανόνα του τείχους προστασίας
+  Ukrainian = Не вдалося змінити стан правила брандмауера
+  Portuguese (Brazil) = Falha ao alterar o estado da regra do firewall
+  Hebrew = שינוי מצב כלל חומת האש נכשל
+  Bulgarian = Неуспешна промяна на състоянието на правило на защитната стена
+  Hungarian = A tűzfalszabály állapotának módosítása sikertelen
 
 ERR_KILLSWITCH_FW_ADD
   English = Failed to add firewall rule
@@ -309,6 +556,19 @@ ERR_KILLSWITCH_FW_ADD
   Dutch = Firewallregel toevoegen mislukt
   Finnish = Palomuurisäännön lisääminen epäonnistui
   Spanish = Error al añadir la regla del cortafuegos
+  Polish = Nie udało się dodać reguły zapory
+  Hindi = फ़ायरवॉल नियम नहीं जोड़ा जा सका
+  Norwegian = Kunne ikke legge til brannmurregel
+  Czech = Nepodařilo se přidat pravidlo brány firewall
+  Turkish = Güvenlik duvarı kuralı eklenemedi
+  Danish = Kunne ikke tilføje firewallregel
+  Serbian (Latin) = Dodavanje pravila zaštitnog zida nije uspelo
+  Greek = Αποτυχία προσθήκης κανόνα στο τείχος προστασίας
+  Ukrainian = Не вдалося додати правило брандмауера
+  Portuguese (Brazil) = Falha ao adicionar a regra do firewall
+  Hebrew = הוספת כלל לחומת האש נכשלה
+  Bulgarian = Неуспешно добавяне на правило на защитната стена
+  Hungarian = A tűzfalszabály hozzáadása sikertelen
 
 ERR_KILLSWITCH_FW_DEL
   English = Failed to delete firewall rule
@@ -324,6 +584,19 @@ ERR_KILLSWITCH_FW_DEL
   Dutch = Firewallregel verwijderen mislukt
   Finnish = Palomuurisäännön poistaminen epäonnistui
   Spanish = Error al eliminar la regla del cortafuegos
+  Polish = Nie udało się usunąć reguły zapory
+  Hindi = फ़ायरवॉल नियम नहीं हटाया जा सका
+  Norwegian = Kunne ikke slette brannmurregel
+  Czech = Nepodařilo se odstranit pravidlo brány firewall
+  Turkish = Güvenlik duvarı kuralı silinemedi
+  Danish = Kunne ikke slette firewallregel
+  Serbian (Latin) = Brisanje pravila zaštitnog zida nije uspelo
+  Greek = Αποτυχία διαγραφής κανόνα του τείχους προστασίας
+  Ukrainian = Не вдалося видалити правило брандмауера
+  Portuguese (Brazil) = Falha ao excluir a regra do firewall
+  Hebrew = מחיקת כלל מחומת האש נכשלה
+  Bulgarian = Неуспешно изтриване на правило на защитната стена
+  Hungarian = A tűzfalszabály törlése sikertelen
 
 ERR_MENU
   English = Creating Menu failed
@@ -339,6 +612,19 @@ ERR_MENU
   Dutch = Menu maken mislukt
   Finnish = Valikon luonti epäonnistui
   Spanish = Error al crear el menú
+  Polish = Nie udało się utworzyć menu
+  Hindi = मेनू नहीं बनाया जा सका
+  Norwegian = Kunne ikke opprette meny
+  Czech = Nepodařilo se vytvořit nabídku
+  Turkish = Menü oluşturulamadı
+  Danish = Kunne ikke oprette menu
+  Serbian (Latin) = Kreiranje menija nije uspelo
+  Greek = Αποτυχία δημιουργίας μενού
+  Ukrainian = Не вдалося створити меню
+  Portuguese (Brazil) = Falha ao criar o menu
+  Hebrew = יצירת התפריט נכשלה
+  Bulgarian = Неуспешно създаване на менюто
+  Hungarian = A menü létrehozása sikertelen
 
 ERR_NEED_ADMIN
   English = This program requires Administrator privileges
@@ -354,6 +640,19 @@ ERR_NEED_ADMIN
   Dutch = Dit programma vereist administratorrechten
   Finnish = Tämä ohjelma vaatii järjestelmänvalvojan oikeudet
   Spanish = Este programa requiere privilegios de administrador
+  Polish = Ten program wymaga uprawnień administratora
+  Hindi = इस प्रोग्राम के लिए व्यवस्थापक अधिकार आवश्यक हैं
+  Norwegian = Dette programmet krever administratorrettigheter
+  Czech = Tento program vyžaduje oprávnění správce
+  Turkish = Bu program yönetici ayrıcalıkları gerektirir
+  Danish = Dette program kræver administratorrettigheder
+  Serbian (Latin) = Ovaj program zahteva administratorske privilegije
+  Greek = Αυτό το πρόγραμμα απαιτεί δικαιώματα διαχειριστή
+  Ukrainian = Ця програма потребує прав адміністратора
+  Portuguese (Brazil) = Este programa requer privilégios de administrador
+  Hebrew = תוכנית זו דורשת הרשאות מנהל מערכת
+  Bulgarian = Тази програма изисква администраторски права
+  Hungarian = A program rendszergazdai jogosultságot igényel
 
 ERR_NO_TOKEN
   English = You didn't enter a token
@@ -369,6 +668,19 @@ ERR_NO_TOKEN
   Dutch = U hebt geen token ingevoerd
   Finnish = Et syöttänyt tunnusta
   Spanish = No ha introducido un token
+  Polish = Nie podano tokena
+  Hindi = आपने टोकन दर्ज नहीं किया
+  Norwegian = Du oppga ikke noe token
+  Czech = Nezadali jste token
+  Turkish = Bir belirteç girmediniz
+  Danish = Du har ikke indtastet et token
+  Serbian (Latin) = Niste uneli token
+  Greek = Δεν εισαγάγατε διακριτικό
+  Ukrainian = Ви не ввели токен
+  Portuguese (Brazil) = Você não inseriu um token
+  Hebrew = לא הוזן אסימון
+  Bulgarian = Не сте въвели токен
+  Hungarian = Nem adott meg tokent
 
 ERR_OLD_WIN
   English = This program only supports Windows Vista and later
@@ -384,21 +696,47 @@ ERR_OLD_WIN
   Dutch = Dit programma ondersteunt alleen Windows Vista en nieuwer
   Finnish = Tämä ohjelma tukee vain Windows Vistaa ja uudempia versioita
   Spanish = Este programa solo es compatible con Windows Vista y versiones posteriores
+  Polish = Ten program obsługuje tylko Windows Vista i nowsze wersje
+  Hindi = यह प्रोग्राम केवल Windows Vista और उसके बाद के संस्करणों का समर्थन करता है
+  Norwegian = Dette programmet støtter bare Windows Vista og nyere
+  Czech = Tento program podporuje pouze Windows Vista a novější
+  Turkish = Bu program yalnızca Windows Vista ve sonraki sürümleri destekler
+  Danish = Dette program understøtter kun Windows Vista og nyere
+  Serbian (Latin) = Ovaj program podržava samo Windows Vista i novije verzije
+  Greek = Αυτό το πρόγραμμα υποστηρίζει μόνο Windows Vista και νεότερες εκδόσεις
+  Ukrainian = Ця програма підтримує лише Windows Vista та новіші версії
+  Portuguese (Brazil) = Este programa oferece suporte apenas ao Windows Vista e versões posteriores
+  Hebrew = תוכנית זו תומכת רק ב-Windows Vista ובגרסאות חדשות יותר
+  Bulgarian = Тази програма поддържа само Windows Vista и по-нови версии
+  Hungarian = A program csak a Windows Vista és újabb verzióit támogatja
 
 ERR_INVALID_PORT
-  English = Port needs to be a number between 1 and 29999. Ports 30000 and above are now reserved for port forwarding.
+  English = Port must be a number between 1 and 65534.
   Japanese = ポート番号は1から65534の間で選んで下さい。
-  Swedish = Port-numret måste vara ett tal mellan 1 och 65534
-  Italian = La porta dev'essere un numero compreso tra 1 e 29999. Le porte dalla 30000 in poi sono attualmente riservate al port forwarding.
-  Russian = Порт должен быть числом от 1 до 29999. Порты 30000 и выше теперь зарезервированы для перенаправления портов.
-  Chinese = 端口必须是 1 到 29999 之间的数字。30000 及以上端口现在保留用于端口转发。
-  Persian = پورت باید عددی بین 1 تا 29999 باشد. پورت‌های 30000 و بالاتر اکنون برای انتقال پورت رزرو شده‌اند.
-  Arabic = يجب أن يكون المنفذ رقمًا بين 1 و29999. المنافذ 30000 وما فوق محجوزة الآن لإعادة توجيه المنافذ.
-  German = Der Port muss eine Zahl zwischen 1 und 29999 sein. Ports ab 30000 sind jetzt für Portweiterleitung reserviert.
-  French = Le port doit être un nombre compris entre 1 et 29999. Les ports 30000 et supérieurs sont désormais réservés au transfert de port.
-  Dutch = De poort moet een getal tussen 1 en 29999 zijn. Poorten 30000 en hoger zijn nu gereserveerd voor port forwarding.
-  Finnish = Portin on oltava numero väliltä 1–29999. Portit 30000 ja sitä suuremmat on nyt varattu portinohjaukselle.
-  Spanish = El puerto debe ser un número entre 1 y 29999. Los puertos 30000 y superiores están reservados para el reenvío de puertos.
+  Swedish = Portnumret måste vara ett tal mellan 1 och 65534.
+  Italian = La porta deve essere un numero compreso tra 1 e 65534.
+  Russian = Номер порта должен быть числом от 1 до 65534.
+  Chinese = 端口必须是 1 到 65534 之间的数字。
+  Persian = شماره پورت باید عددی بین 1 و 65534 باشد.
+  Arabic = يجب أن يكون رقم المنفذ بين 1 و65534.
+  German = Die Portnummer muss zwischen 1 und 65534 liegen.
+  French = Le numéro de port doit être compris entre 1 et 65534.
+  Dutch = Het poortnummer moet tussen 1 en 65534 liggen.
+  Finnish = Portin numeron on oltava väliltä 1–65534.
+  Spanish = El puerto debe ser un número entre 1 y 65534.
+  Polish = Numer portu musi być liczbą od 1 do 65534.
+  Hindi = पोर्ट संख्या 1 से 65534 के बीच होनी चाहिए।
+  Norwegian = Portnummeret må være et tall mellom 1 og 65534.
+  Czech = Číslo portu musí být v rozsahu 1 až 65534.
+  Turkish = Port numarası 1 ile 65534 arasında olmalıdır.
+  Danish = Portnummeret skal være et tal mellem 1 og 65534.
+  Serbian (Latin) = Broj porta mora biti između 1 i 65534.
+  Greek = Ο αριθμός θύρας πρέπει να είναι από 1 έως 65534.
+  Ukrainian = Номер порту має бути числом від 1 до 65534.
+  Portuguese (Brazil) = A porta deve ser um número entre 1 e 65534.
+  Hebrew = מספר הפורט חייב להיות בין 1 ל-65534.
+  Bulgarian = Номерът на порта трябва да е между 1 и 65534.
+  Hungarian = A portszámnak 1 és 65534 között kell lennie.
 
 ERR_PORT_8443_RESERVED
   English = Error: port 8443 is reserved for Xray
@@ -414,6 +752,19 @@ ERR_PORT_8443_RESERVED
   Dutch = Fout: poort 8443 is gereserveerd voor Xray
   Finnish = Virhe: portti 8443 on varattu Xraylle
   Spanish = Error: el puerto 8443 está reservado para Xray
+  Polish = Błąd: port 8443 jest zarezerwowany dla Xray
+  Hindi = त्रुटि: पोर्ट 8443 Xray के लिए आरक्षित है
+  Norwegian = Feil: port 8443 er reservert for Xray
+  Czech = Chyba: port 8443 je vyhrazen pro Xray
+  Turkish = Hata: 8443 numaralı port Xray için ayrılmıştır
+  Danish = Fejl: port 8443 er reserveret til Xray
+  Serbian (Latin) = Greška: port 8443 je rezervisan za Xray
+  Greek = Σφάλμα: η θύρα 8443 προορίζεται για το Xray
+  Ukrainian = Помилка: порт 8443 зарезервовано для Xray
+  Portuguese (Brazil) = Erro: a porta 8443 está reservada para o Xray
+  Hebrew = שגיאה: יציאה 8443 שמורה ל-Xray
+  Bulgarian = Грешка: порт 8443 е запазен за Xray
+  Hungarian = Hiba: a 8443-as port az Xray számára van fenntartva
 
 ERR_TUNNEL
   English = Cannot start tunnel
@@ -429,6 +780,19 @@ ERR_TUNNEL
   Dutch = Kan tunnel niet starten
   Finnish = Tunnelia ei voi käynnistää
   Spanish = No se puede iniciar el túnel
+  Polish = Nie można uruchomić tunelu
+  Hindi = टनल शुरू नहीं हो सकी
+  Norwegian = Kan ikke starte tunnelen
+  Czech = Nelze spustit tunel
+  Turkish = Tünel başlatılamıyor
+  Danish = Kan ikke starte tunnelen
+  Serbian (Latin) = Nije moguće pokrenuti tunel
+  Greek = Αδυναμία εκκίνησης της σήραγγας
+  Ukrainian = Не вдалося запустити тунель
+  Portuguese (Brazil) = Não foi possível iniciar o túnel
+  Hebrew = לא ניתן להפעיל את המנהרה
+  Bulgarian = Тунелът не може да бъде стартиран
+  Hungarian = Az alagút nem indítható el
 
 ERR_TUNNEL_DIFFERENT_HOST
   English = Tunnel host must be different from the selected VPN node
@@ -444,6 +808,19 @@ ERR_TUNNEL_DIFFERENT_HOST
   Dutch = De tunnelhost moet verschillen van de geselecteerde VPN-node
   Finnish = Tunnelin isännän on oltava eri kuin valittu VPN-solmu
   Spanish = El host del túnel debe ser distinto del nodo VPN seleccionado
+  Polish = Host tunelu musi być inny niż wybrany węzeł VPN
+  Hindi = टनल का होस्ट चुने गए VPN नोड से अलग होना चाहिए
+  Norwegian = Tunnelverten må være forskjellig fra den valgte VPN-noden
+  Czech = Hostitel tunelu se musí lišit od vybraného uzlu VPN
+  Turkish = Tünel sunucusu seçilen VPN düğümünden farklı olmalıdır
+  Danish = Tunnelværten skal være forskellig fra den valgte VPN-node
+  Serbian (Latin) = Host tunela mora se razlikovati od izabranog VPN čvora
+  Greek = Ο κεντρικός υπολογιστής της σήραγγας πρέπει να διαφέρει από τον επιλεγμένο κόμβο VPN
+  Ukrainian = Хост тунелю має відрізнятися від вибраного вузла VPN
+  Portuguese (Brazil) = O host do túnel deve ser diferente do nó VPN selecionado
+  Hebrew = מארח המנהרה חייב להיות שונה מצומת ה-VPN שנבחר
+  Bulgarian = Хостът на тунела трябва да е различен от избрания VPN възел
+  Hungarian = Az alagút kiszolgálójának különböznie kell a kiválasztott VPN-csomóponttól
 
 ERR_VERIFY
   English = File verification failed
@@ -459,6 +836,19 @@ ERR_VERIFY
   Dutch = Bestandsverificatie mislukt
   Finnish = Tiedoston vahvistus epäonnistui
   Spanish = Error al verificar el archivo
+  Polish = Weryfikacja pliku nie powiodła się
+  Hindi = फ़ाइल का सत्यापन विफल रहा
+  Norwegian = Filverifisering mislyktes
+  Czech = Ověření souboru se nezdařilo
+  Turkish = Dosya doğrulaması başarısız oldu
+  Danish = Filverificering mislykkedes
+  Serbian (Latin) = Provera datoteke nije uspela
+  Greek = Η επαλήθευση του αρχείου απέτυχε
+  Ukrainian = Не вдалося перевірити файл
+  Portuguese (Brazil) = Falha na verificação do arquivo
+  Hebrew = אימות הקובץ נכשל
+  Bulgarian = Неуспешна проверка на файла
+  Hungarian = A fájl ellenőrzése sikertelen
 
 QUESTION_ANOTHERPROG1
   English = Another program is attempting to close the cryptostorm client.
@@ -474,6 +864,19 @@ QUESTION_ANOTHERPROG1
   Dutch = Een ander programma probeert de cryptostorm-client te sluiten.
   Finnish = Toinen ohjelma yrittää sulkea cryptostorm-asiakasohjelman.
   Spanish = Otro programa está intentando cerrar el cliente de cryptostorm.
+  Polish = Inny program próbuje zamknąć klienta cryptostorm.
+  Hindi = एक अन्य प्रोग्राम cryptostorm क्लाइंट को बंद करने का प्रयास कर रहा है।
+  Norwegian = Et annet program forsøker å lukke cryptostorm-klienten.
+  Czech = Jiný program se pokouší ukončit klienta cryptostorm.
+  Turkish = Başka bir program cryptostorm istemcisini kapatmaya çalışıyor.
+  Danish = Et andet program forsøger at lukke cryptostorm-klienten.
+  Serbian (Latin) = Drugi program pokušava da zatvori cryptostorm klijent.
+  Greek = Ένα άλλο πρόγραμμα προσπαθεί να κλείσει την εφαρμογή cryptostorm.
+  Ukrainian = Інша програма намагається закрити клієнт cryptostorm.
+  Portuguese (Brazil) = Outro programa está tentando fechar o cliente cryptostorm.
+  Hebrew = תוכנית אחרת מנסה לסגור את יישום cryptostorm.
+  Bulgarian = Друга програма се опитва да затвори клиента cryptostorm.
+  Hungarian = Egy másik program megpróbálja bezárni a cryptostorm klienst.
 
 QUESTION_ANOTHERPROG2
   English = Do you want to allow this?
@@ -489,6 +892,19 @@ QUESTION_ANOTHERPROG2
   Dutch = Wilt u dit toestaan?
   Finnish = Haluatko sallia tämän?
   Spanish = ¿Desea permitirlo?
+  Polish = Czy chcesz na to zezwolić?
+  Hindi = क्या आप इसकी अनुमति देना चाहते हैं?
+  Norwegian = Vil du tillate dette?
+  Czech = Chcete to povolit?
+  Turkish = Buna izin vermek istiyor musunuz?
+  Danish = Vil du tillade dette?
+  Serbian (Latin) = Želite li to da dozvolite?
+  Greek = Θέλετε να το επιτρέψετε;
+  Ukrainian = Дозволити це?
+  Portuguese (Brazil) = Você deseja permitir isso?
+  Hebrew = האם לאפשר זאת?
+  Bulgarian = Искате ли да разрешите това?
+  Hungarian = Engedélyezi ezt?
 
 QUESTION_ANOTHERPROG3
   English = (If you are upgrading using setup.exe, choose "Yes" here)
@@ -504,6 +920,19 @@ QUESTION_ANOTHERPROG3
   Dutch = (Als u een upgrade uitvoert met setup.exe, kiest u hier “Ja”)
   Finnish = (Jos päivität setup.exe-ohjelmalla, valitse tässä “Kyllä”)
   Spanish = (Si está actualizando con setup.exe, elija “Sí” aquí)
+  Polish = (Jeśli aktualizujesz za pomocą setup.exe, wybierz tutaj „Tak”)
+  Hindi = (यदि आप setup.exe से अपग्रेड कर रहे हैं, तो यहाँ "हाँ" चुनें)
+  Norwegian = (Hvis du oppgraderer med setup.exe, velg «Ja» her)
+  Czech = (Pokud aktualizujete pomocí setup.exe, zvolte zde „Ano“)
+  Turkish = (setup.exe ile güncelleme yapıyorsanız burada "Evet" seçeneğini seçin)
+  Danish = (Hvis du opgraderer med setup.exe, skal du vælge ”Ja” her)
+  Serbian (Latin) = (Ako vršite nadogradnju pomoću setup.exe, ovde izaberite „Da“)
+  Greek = (Αν κάνετε αναβάθμιση μέσω του setup.exe, επιλέξτε εδώ «Ναι»)
+  Ukrainian = (Якщо ви оновлюєте програму за допомогою setup.exe, виберіть тут «Так»)
+  Portuguese (Brazil) = (Se estiver atualizando pelo setup.exe, escolha "Sim" aqui)
+  Hebrew = (בעת שדרוג באמצעות setup.exe, יש לבחור כאן ״כן״)
+  Bulgarian = (Ако обновявате чрез setup.exe, изберете „Да“ тук)
+  Hungarian = (Ha a setup.exe segítségével frissít, itt válassza az „Igen” lehetőséget)
 
 QUESTION_DISCONNECT1
   English = You are connected to Cryptostorm.
@@ -519,6 +948,19 @@ QUESTION_DISCONNECT1
   Dutch = U bent verbonden met Cryptostorm.
   Finnish = Olet yhteydessä Cryptostormiin.
   Spanish = Está conectado a Cryptostorm.
+  Polish = Masz połączenie z Cryptostorm.
+  Hindi = आप Cryptostorm से कनेक्ट हैं।
+  Norwegian = Du er koblet til Cryptostorm.
+  Czech = Jste připojeni k Cryptostorm.
+  Turkish = Cryptostorm'a bağlısınız.
+  Danish = Du er forbundet til Cryptostorm.
+  Serbian (Latin) = Povezani ste na Cryptostorm.
+  Greek = Έχετε συνδεθεί στο Cryptostorm.
+  Ukrainian = Ви підключені до Cryptostorm.
+  Portuguese (Brazil) = Você está conectado à Cryptostorm.
+  Hebrew = החיבור ל-Cryptostorm פעיל.
+  Bulgarian = Свързани сте с Cryptostorm.
+  Hungarian = Csatlakozik a Cryptostormhoz.
 
 QUESTION_DISCONNECT2
   English = If you disconnect you will no longer be secured.
@@ -534,6 +976,19 @@ QUESTION_DISCONNECT2
   Dutch = Als u de verbinding verbreekt, bent u niet langer beschermd.
   Finnish = Jos katkaiset yhteyden, et ole enää suojattu.
   Spanish = Si desconecta, dejará de estar protegido.
+  Polish = Po rozłączeniu nie będziesz już chroniony.
+  Hindi = यदि आप कनेक्शन तोड़ते हैं, तो आप सुरक्षित नहीं रहेंगे।
+  Norwegian = Hvis du kobler fra, vil du ikke lenger være beskyttet.
+  Czech = Po odpojení již nebudete chráněni.
+  Turkish = Bağlantıyı keserseniz artık korunmayacaksınız.
+  Danish = Hvis du afbryder forbindelsen, er du ikke længere beskyttet.
+  Serbian (Latin) = Ako prekinete vezu, više nećete biti zaštićeni.
+  Greek = Αν αποσυνδεθείτε, δεν θα προστατεύεστε πλέον.
+  Ukrainian = Якщо ви відключитеся, то більше не будете захищені.
+  Portuguese (Brazil) = Se você se desconectar, não estará mais protegido.
+  Hebrew = לאחר ניתוק החיבור, ההגנה לא תהיה פעילה עוד.
+  Bulgarian = Ако прекъснете връзката, вече няма да сте защитени.
+  Hungarian = Ha bontja a kapcsolatot, a védelem megszűnik.
 
 QUESTION_DISCONNECT3
   English = Are you sure you want to disconnect?
@@ -549,6 +1004,19 @@ QUESTION_DISCONNECT3
   Dutch = Weet u zeker dat u de verbinding wilt verbreken?
   Finnish = Haluatko varmasti katkaista yhteyden?
   Spanish = ¿Seguro que desea desconectar?
+  Polish = Czy na pewno chcesz się rozłączyć?
+  Hindi = क्या आप वाकई कनेक्शन तोड़ना चाहते हैं?
+  Norwegian = Er du sikker på at du vil koble fra?
+  Czech = Opravdu se chcete odpojit?
+  Turkish = Bağlantıyı kesmek istediğinizden emin misiniz?
+  Danish = Er du sikker på, at du vil afbryde forbindelsen?
+  Serbian (Latin) = Da li ste sigurni da želite da prekinete vezu?
+  Greek = Είστε βέβαιοι ότι θέλετε να αποσυνδεθείτε;
+  Ukrainian = Ви впевнені, що бажаєте відключитися?
+  Portuguese (Brazil) = Tem certeza de que deseja se desconectar?
+  Hebrew = האם אכן לנתק את החיבור?
+  Bulgarian = Сигурни ли сте, че искате да прекъснете връзката?
+  Hungarian = Biztosan bontja a kapcsolatot?
 
 QUESTION_KILLSWITCH1
   English = The kill switch is still enabled.
@@ -564,6 +1032,19 @@ QUESTION_KILLSWITCH1
   Dutch = De killswitch is nog ingeschakeld.
   Finnish = Kill switch on edelleen käytössä.
   Spanish = El killswitch sigue activado.
+  Polish = Kill switch jest nadal włączony.
+  Hindi = किल स्विच अभी भी चालू है।
+  Norwegian = Kill switch er fortsatt aktivert.
+  Czech = Kill switch je stále zapnutý.
+  Turkish = Kill switch hâlâ etkin.
+  Danish = Kill switch er stadig aktiveret.
+  Serbian (Latin) = Kill switch je još uvek uključen.
+  Greek = Το kill switch παραμένει ενεργό.
+  Ukrainian = Kill switch усе ще ввімкнено.
+  Portuguese (Brazil) = O kill switch ainda está ativado.
+  Hebrew = מתג הניתוק (kill switch) עדיין מופעל.
+  Bulgarian = Kill switch все още е включен.
+  Hungarian = A kill switch továbbra is engedélyezve van.
 
 QUESTION_KILLSWITCH2
   English = Do you want to disable it?
@@ -579,6 +1060,19 @@ QUESTION_KILLSWITCH2
   Dutch = Wilt u deze uitschakelen?
   Finnish = Haluatko poistaa sen käytöstä?
   Spanish = ¿Desea desactivarlo?
+  Polish = Czy chcesz go wyłączyć?
+  Hindi = क्या आप इसे बंद करना चाहते हैं?
+  Norwegian = Vil du deaktivere den?
+  Czech = Chcete jej vypnout?
+  Turkish = Devre dışı bırakmak istiyor musunuz?
+  Danish = Vil du deaktivere den?
+  Serbian (Latin) = Želite li da ga isključite?
+  Greek = Θέλετε να το απενεργοποιήσετε;
+  Ukrainian = Бажаєте його вимкнути?
+  Portuguese (Brazil) = Você deseja desativá-lo?
+  Hebrew = האם להשבית אותו?
+  Bulgarian = Искате ли да го изключите?
+  Hungarian = Szeretné letiltani?
 
 QUESTION_NEWVER1
   English = There is a new version available.
@@ -594,6 +1088,19 @@ QUESTION_NEWVER1
   Dutch = Er is een nieuwe versie beschikbaar.
   Finnish = Uusi versio on saatavilla.
   Spanish = Hay una nueva versión disponible.
+  Polish = Dostępna jest nowa wersja.
+  Hindi = एक नया संस्करण उपलब्ध है।
+  Norwegian = En ny versjon er tilgjengelig.
+  Czech = Je k dispozici nová verze.
+  Turkish = Yeni bir sürüm mevcut.
+  Danish = En ny version er tilgængelig.
+  Serbian (Latin) = Dostupna je nova verzija.
+  Greek = Υπάρχει διαθέσιμη νέα έκδοση.
+  Ukrainian = Доступна нова версія.
+  Portuguese (Brazil) = Uma nova versão está disponível.
+  Hebrew = גרסה חדשה זמינה.
+  Bulgarian = Налична е нова версия.
+  Hungarian = Új verzió érhető el.
 
 QUESTION_NEWVER2
   English = Would you like to upgrade now?
@@ -609,6 +1116,19 @@ QUESTION_NEWVER2
   Dutch = Wilt u nu upgraden?
   Finnish = Haluatko päivittää nyt?
   Spanish = ¿Desea actualizar ahora?
+  Polish = Czy chcesz teraz zaktualizować program?
+  Hindi = क्या आप अभी अपग्रेड करना चाहते हैं?
+  Norwegian = Vil du oppgradere nå?
+  Czech = Chcete nyní aktualizovat?
+  Turkish = Şimdi güncellemek ister misiniz?
+  Danish = Vil du opgradere nu?
+  Serbian (Latin) = Želite li sada da izvršite nadogradnju?
+  Greek = Θέλετε να κάνετε αναβάθμιση τώρα;
+  Ukrainian = Бажаєте оновитися зараз?
+  Portuguese (Brazil) = Deseja atualizar agora?
+  Hebrew = האם לשדרג כעת?
+  Bulgarian = Искате ли да обновите сега?
+  Hungarian = Szeretne most frissíteni?
 
 QUESTION_ONLYONE1
   English = Only one instance of this program can be ran at a time.
@@ -624,6 +1144,19 @@ QUESTION_ONLYONE1
   Dutch = Er kan maar één exemplaar van dit programma tegelijk worden uitgevoerd.
   Finnish = Tästä ohjelmasta voi olla käynnissä vain yksi ilmentymä kerrallaan.
   Spanish = Solo se puede ejecutar una instancia de este programa a la vez.
+  Polish = Jednocześnie może działać tylko jedna instancja tego programu.
+  Hindi = इस प्रोग्राम का केवल एक इंस्टेंस एक समय में चल सकता है।
+  Norwegian = Bare én forekomst av dette programmet kan kjøre om gangen.
+  Czech = Současně může běžet pouze jedna instance tohoto programu.
+  Turkish = Bu programın aynı anda yalnızca bir örneği çalışabilir.
+  Danish = Kun én instans af dette program kan køre ad gangen.
+  Serbian (Latin) = Istovremeno može raditi samo jedna instanca ovog programa.
+  Greek = Μόνο μία παρουσία του προγράμματος μπορεί να εκτελείται κάθε φορά.
+  Ukrainian = Одночасно може працювати лише один екземпляр цієї програми.
+  Portuguese (Brazil) = Apenas uma instância deste programa pode ser executada por vez.
+  Hebrew = ניתן להפעיל רק מופע אחד של תוכנית זו בכל פעם.
+  Bulgarian = Само един екземпляр на тази програма може да работи едновременно.
+  Hungarian = A programnak egyszerre csak egy példánya futhat.
 
 QUESTION_ONLYONE2
   English = Would you like to close the other instance?
@@ -639,6 +1172,19 @@ QUESTION_ONLYONE2
   Dutch = Wilt u het andere exemplaar sluiten?
   Finnish = Haluatko sulkea toisen ilmentymän?
   Spanish = ¿Desea cerrar la otra instancia?
+  Polish = Czy chcesz zamknąć drugą instancję?
+  Hindi = क्या आप दूसरा इंस्टेंस बंद करना चाहते हैं?
+  Norwegian = Vil du lukke den andre forekomsten?
+  Czech = Chcete ukončit druhou instanci?
+  Turkish = Diğer örneği kapatmak ister misiniz?
+  Danish = Vil du lukke den anden instans?
+  Serbian (Latin) = Želite li da zatvorite drugu instancu?
+  Greek = Θέλετε να κλείσετε την άλλη παρουσία;
+  Ukrainian = Бажаєте закрити інший екземпляр?
+  Portuguese (Brazil) = Deseja fechar a outra instância?
+  Hebrew = האם לסגור את המופע האחר?
+  Bulgarian = Искате ли да затворите другия екземпляр?
+  Hungarian = Szeretné bezárni a másik példányt?
 
 QUESTION_WINFIRE1
   English = The Windows Firewall service is turned off, and this killswitch requires it to be on.
@@ -654,6 +1200,19 @@ QUESTION_WINFIRE1
   Dutch = De Windows Firewall-service is uitgeschakeld en deze killswitch vereist dat deze is ingeschakeld.
   Finnish = Windowsin palomuuripalvelu on pois päältä, ja tämä kill switch vaatii sen olevan käytössä.
   Spanish = El servicio Firewall de Windows está desactivado y este killswitch necesita que esté activado.
+  Polish = Usługa Zapora systemu Windows jest wyłączona, a kill switch wymaga jej działania.
+  Hindi = Windows फ़ायरवॉल सेवा बंद है और किल स्विच के लिए इसका चालू होना आवश्यक है।
+  Norwegian = Windows-brannmurtjenesten er slått av, og kill switch krever at den er på.
+  Czech = Služba Brána firewall systému Windows je vypnutá a kill switch vyžaduje její zapnutí.
+  Turkish = Windows Güvenlik Duvarı hizmeti kapalı ve kill switch bu hizmetin açık olmasını gerektiriyor.
+  Danish = Windows Firewall-tjenesten er slået fra, og kill switch kræver, at den er slået til.
+  Serbian (Latin) = Usluga Windows zaštitnog zida je isključena, a kill switch zahteva da bude uključena.
+  Greek = Η υπηρεσία Τείχος προστασίας των Windows είναι απενεργοποιημένη και το kill switch απαιτεί να είναι ενεργή.
+  Ukrainian = Службу брандмауера Windows вимкнено, а для роботи kill switch її потрібно ввімкнути.
+  Portuguese (Brazil) = O serviço do Firewall do Windows está desativado, e o kill switch exige que ele esteja ativado.
+  Hebrew = שירות חומת האש של Windows כבוי, ופעולת מתג הניתוק מחייבת את הפעלתו.
+  Bulgarian = Услугата на защитната стена на Windows е изключена, а kill switch изисква тя да е включена.
+  Hungarian = A Windows tűzfal szolgáltatása ki van kapcsolva, pedig a kill switch működéséhez szükség van rá.
 
 QUESTION_WINFIRE2
   English = Would you like to turn on the Windows Firewall? Choosing "No" will disable the killswitch.
@@ -669,6 +1228,19 @@ QUESTION_WINFIRE2
   Dutch = Wilt u Windows Firewall inschakelen? Als u “Nee” kiest, wordt de killswitch uitgeschakeld.
   Finnish = Haluatko ottaa Windowsin palomuurin käyttöön? Valinta “Ei” poistaa kill switchin käytöstä.
   Spanish = ¿Desea activar Firewall de Windows? Si elige “No”, se desactivará el killswitch.
+  Polish = Czy chcesz włączyć Zaporę systemu Windows? Wybranie „Nie” wyłączy kill switch.
+  Hindi = क्या आप Windows फ़ायरवॉल चालू करना चाहते हैं? "नहीं" चुनने से किल स्विच बंद हो जाएगा।
+  Norwegian = Vil du slå på Windows-brannmuren? Hvis du velger «Nei», deaktiveres kill switch.
+  Czech = Chcete zapnout bránu firewall systému Windows? Volba „Ne“ vypne kill switch.
+  Turkish = Windows Güvenlik Duvarı'nı açmak ister misiniz? "Hayır" seçeneği kill switch'i devre dışı bırakır.
+  Danish = Vil du slå Windows Firewall til? Hvis du vælger ”Nej”, deaktiveres kill switch.
+  Serbian (Latin) = Želite li da uključite Windows zaštitni zid? Izbor „Ne“ isključiće kill switch.
+  Greek = Θέλετε να ενεργοποιήσετε το Τείχος προστασίας των Windows; Η επιλογή «Όχι» θα απενεργοποιήσει το kill switch.
+  Ukrainian = Бажаєте ввімкнути брандмауер Windows? Вибір «Ні» вимкне kill switch.
+  Portuguese (Brazil) = Deseja ativar o Firewall do Windows? Escolher "Não" desativará o kill switch.
+  Hebrew = האם להפעיל את חומת האש של Windows? בחירה ב״לא״ תשבית את מתג הניתוק.
+  Bulgarian = Искате ли да включите защитната стена на Windows? Изборът на „Не“ ще изключи kill switch.
+  Hungarian = Bekapcsolja a Windows tűzfalat? A „Nem” választása letiltja a kill switch funkciót.
 
 TXT_ABORT
   English = Abort
@@ -684,6 +1256,19 @@ TXT_ABORT
   Dutch = Afbreken
   Finnish = Keskeytä
   Spanish = Cancelar
+  Polish = Przerwij
+  Hindi = रद्द करें
+  Norwegian = Avbryt
+  Czech = Přerušit
+  Turkish = İptal
+  Danish = Afbryd
+  Serbian (Latin) = Prekini
+  Greek = Ματαίωση
+  Ukrainian = Перервати
+  Portuguese (Brazil) = Cancelar
+  Hebrew = ביטול
+  Bulgarian = Прекратяване
+  Hungarian = Megszakítás
 
 TXT_ADVANCED
   English = Advanced
@@ -699,6 +1284,19 @@ TXT_ADVANCED
   Dutch = Geavanceerd
   Finnish = Lisäasetukset
   Spanish = Avanzado
+  Polish = Zaawansowane
+  Hindi = उन्नत
+  Norwegian = Avansert
+  Czech = Pokročilé
+  Turkish = Gelişmiş
+  Danish = Avanceret
+  Serbian (Latin) = Napredno
+  Greek = Για προχωρημένους
+  Ukrainian = Розширені
+  Portuguese (Brazil) = Avançado
+  Hebrew = מתקדם
+  Bulgarian = Разширени
+  Hungarian = Speciális
 
 TXT_ADVANCED_OPTIONS
   English = Advanced options
@@ -714,6 +1312,19 @@ TXT_ADVANCED_OPTIONS
   Dutch = Geavanceerde opties
   Finnish = Lisäasetukset
   Spanish = Opciones avanzadas
+  Polish = Opcje zaawansowane
+  Hindi = उन्नत विकल्प
+  Norwegian = Avanserte innstillinger
+  Czech = Pokročilé možnosti
+  Turkish = Gelişmiş seçenekler
+  Danish = Avancerede indstillinger
+  Serbian (Latin) = Napredne opcije
+  Greek = Σύνθετες επιλογές
+  Ukrainian = Розширені параметри
+  Portuguese (Brazil) = Opções avançadas
+  Hebrew = אפשרויות מתקדמות
+  Bulgarian = Разширени настройки
+  Hungarian = Speciális beállítások
 
 TXT_AUTO_CONNECT
   English = Automatically connect
@@ -729,6 +1340,19 @@ TXT_AUTO_CONNECT
   Dutch = Automatisch verbinden
   Finnish = Yhdistä automaattisesti
   Spanish = Conectar automáticamente
+  Polish = Łącz automatycznie
+  Hindi = स्वचालित रूप से कनेक्ट करें
+  Norwegian = Koble til automatisk
+  Czech = Připojovat automaticky
+  Turkish = Otomatik bağlan
+  Danish = Opret automatisk forbindelse
+  Serbian (Latin) = Automatsko povezivanje
+  Greek = Αυτόματη σύνδεση
+  Ukrainian = Підключатися автоматично
+  Portuguese (Brazil) = Conectar automaticamente
+  Hebrew = התחברות אוטומטית
+  Bulgarian = Автоматично свързване
+  Hungarian = Automatikus csatlakozás
 
 TXT_AUTO_START
   English = Automatically start with Windows
@@ -744,6 +1368,19 @@ TXT_AUTO_START
   Dutch = Automatisch starten met Windows
   Finnish = Käynnistä automaattisesti Windowsin kanssa
   Spanish = Iniciar automáticamente con Windows
+  Polish = Uruchamiaj automatycznie z systemem Windows
+  Hindi = Windows के साथ स्वचालित रूप से शुरू करें
+  Norwegian = Start automatisk med Windows
+  Czech = Spouštět automaticky se systémem Windows
+  Turkish = Windows ile otomatik başlat
+  Danish = Start automatisk med Windows
+  Serbian (Latin) = Automatsko pokretanje uz Windows
+  Greek = Αυτόματη εκκίνηση με τα Windows
+  Ukrainian = Автоматично запускати разом із Windows
+  Portuguese (Brazil) = Iniciar automaticamente com o Windows
+  Hebrew = הפעלה אוטומטית עם Windows
+  Bulgarian = Автоматично стартиране с Windows
+  Hungarian = Automatikus indítás a Windowsszal
 
 TXT_BACK
   English = Back
@@ -759,6 +1396,19 @@ TXT_BACK
   Dutch = Terug
   Finnish = Takaisin
   Spanish = Atrás
+  Polish = Wstecz
+  Hindi = वापस
+  Norwegian = Tilbake
+  Czech = Zpět
+  Turkish = Geri
+  Danish = Tilbage
+  Serbian (Latin) = Nazad
+  Greek = Πίσω
+  Ukrainian = Назад
+  Portuguese (Brazil) = Voltar
+  Hebrew = חזרה
+  Bulgarian = Назад
+  Hungarian = Vissza
 
 TXT_CHECKING_TOKEN
   English = Checking token syntax
@@ -774,6 +1424,19 @@ TXT_CHECKING_TOKEN
   Dutch = Tokensyntaxis controleren
   Finnish = Tarkistetaan tunnuksen syntaksia
   Spanish = Comprobando sintaxis del token
+  Polish = Sprawdzanie formatu tokena
+  Hindi = टोकन का प्रारूप जाँचा जा रहा है
+  Norwegian = Kontrollerer tokenformat
+  Czech = Kontrola formátu tokenu
+  Turkish = Belirteç biçimi denetleniyor
+  Danish = Kontrollerer tokenformat
+  Serbian (Latin) = Provera formata tokena
+  Greek = Έλεγχος μορφής διακριτικού
+  Ukrainian = Перевірка формату токена
+  Portuguese (Brazil) = Verificando o formato do token
+  Hebrew = בדיקת מבנה האסימון
+  Bulgarian = Проверка на формата на токена
+  Hungarian = A token formátumának ellenőrzése
 
 TXT_CONNECT
   English = Connect
@@ -789,6 +1452,19 @@ TXT_CONNECT
   Dutch = Verbinden
   Finnish = Yhdistä
   Spanish = Conectar
+  Polish = Połącz
+  Hindi = कनेक्ट करें
+  Norwegian = Koble til
+  Czech = Připojit
+  Turkish = Bağlan
+  Danish = Forbind
+  Serbian (Latin) = Poveži se
+  Greek = Σύνδεση
+  Ukrainian = Підключити
+  Portuguese (Brazil) = Conectar
+  Hebrew = התחברות
+  Bulgarian = Свързване
+  Hungarian = Csatlakozás
 
 TXT_CONNECTED
   English = Connected
@@ -804,6 +1480,19 @@ TXT_CONNECTED
   Dutch = Verbonden
   Finnish = Yhdistetty
   Spanish = Conectado
+  Polish = Połączono
+  Hindi = कनेक्टेड
+  Norwegian = Tilkoblet
+  Czech = Připojeno
+  Turkish = Bağlandı
+  Danish = Forbundet
+  Serbian (Latin) = Povezano
+  Greek = Συνδέθηκε
+  Ukrainian = Підключено
+  Portuguese (Brazil) = Conectado
+  Hebrew = מחובר
+  Bulgarian = Свързано
+  Hungarian = Csatlakozva
 
 TXT_CONNECTING
   English = Connecting
@@ -819,6 +1508,19 @@ TXT_CONNECTING
   Dutch = Verbinden
   Finnish = Yhdistetään
   Spanish = Conectando
+  Polish = Łączenie
+  Hindi = कनेक्ट हो रहा है
+  Norwegian = Kobler til
+  Czech = Připojování
+  Turkish = Bağlanıyor
+  Danish = Opretter forbindelse
+  Serbian (Latin) = Povezivanje
+  Greek = Σύνδεση σε εξέλιξη
+  Ukrainian = Підключення
+  Portuguese (Brazil) = Conectando
+  Hebrew = מתבצעת התחברות
+  Bulgarian = Свързване в ход
+  Hungarian = Csatlakozás folyamatban
 
 TXT_STARTING_SSH_TUNNEL
   English = Starting SSH tunnel...
@@ -834,6 +1536,19 @@ TXT_STARTING_SSH_TUNNEL
   Dutch = SSH-tunnel starten...
   Finnish = Käynnistetään SSH-tunnelia...
   Spanish = Iniciando túnel SSH...
+  Polish = Uruchamianie tunelu SSH...
+  Hindi = SSH टनल शुरू हो रही है...
+  Norwegian = Starter SSH-tunnel...
+  Czech = Spouštění tunelu SSH...
+  Turkish = SSH tüneli başlatılıyor...
+  Danish = Starter SSH-tunnel...
+  Serbian (Latin) = Pokretanje SSH tunela...
+  Greek = Εκκίνηση σήραγγας SSH...
+  Ukrainian = Запуск тунелю SSH...
+  Portuguese (Brazil) = Iniciando túnel SSH...
+  Hebrew = מפעיל מנהרת SSH...
+  Bulgarian = Стартиране на SSH тунел...
+  Hungarian = SSH-alagút indítása...
 
 TXT_STARTING_HTTPS_TUNNEL
   English = Starting HTTPS tunnel...
@@ -849,6 +1564,19 @@ TXT_STARTING_HTTPS_TUNNEL
   Dutch = HTTPS-tunnel starten...
   Finnish = Käynnistetään HTTPS-tunnelia...
   Spanish = Iniciando túnel HTTPS...
+  Polish = Uruchamianie tunelu HTTPS...
+  Hindi = HTTPS टनल शुरू हो रही है...
+  Norwegian = Starter HTTPS-tunnel...
+  Czech = Spouštění tunelu HTTPS...
+  Turkish = HTTPS tüneli başlatılıyor...
+  Danish = Starter HTTPS-tunnel...
+  Serbian (Latin) = Pokretanje HTTPS tunela...
+  Greek = Εκκίνηση σήραγγας HTTPS...
+  Ukrainian = Запуск тунелю HTTPS...
+  Portuguese (Brazil) = Iniciando túnel HTTPS...
+  Hebrew = מפעיל מנהרת HTTPS...
+  Bulgarian = Стартиране на HTTPS тунел...
+  Hungarian = HTTPS-alagút indítása...
 
 TXT_STARTING_XRAY_TUNNEL
   English = Starting Xray tunnel...
@@ -864,6 +1592,19 @@ TXT_STARTING_XRAY_TUNNEL
   Dutch = Xray-tunnel starten...
   Finnish = Käynnistetään Xray-tunnelia...
   Spanish = Iniciando túnel Xray...
+  Polish = Uruchamianie tunelu Xray...
+  Hindi = Xray टनल शुरू हो रही है...
+  Norwegian = Starter Xray-tunnel...
+  Czech = Spouštění tunelu Xray...
+  Turkish = Xray tüneli başlatılıyor...
+  Danish = Starter Xray-tunnel...
+  Serbian (Latin) = Pokretanje Xray tunela...
+  Greek = Εκκίνηση σήραγγας Xray...
+  Ukrainian = Запуск тунелю Xray...
+  Portuguese (Brazil) = Iniciando túnel Xray...
+  Hebrew = מפעיל מנהרת Xray...
+  Bulgarian = Стартиране на Xray тунел...
+  Hungarian = Xray-alagút indítása...
 
 TXT_CONNECT_PORT
   English = Connect to port
@@ -879,6 +1620,19 @@ TXT_CONNECT_PORT
   Dutch = Verbinden met poort
   Finnish = Yhdistä porttiin
   Spanish = Conectar al puerto
+  Polish = Połącz z portem
+  Hindi = कनेक्शन पोर्ट
+  Norwegian = Koble til port
+  Czech = Připojit k portu
+  Turkish = Bağlantı portu
+  Danish = Forbind til port
+  Serbian (Latin) = Poveži se na port
+  Greek = Θύρα σύνδεσης
+  Ukrainian = Підключатися до порту
+  Portuguese (Brazil) = Conectar à porta
+  Hebrew = יציאת חיבור
+  Bulgarian = Порт за свързване
+  Hungarian = Csatlakozási port
 
 TXT_CONNECT_PROTOCOL
   English = Connect with protocol
@@ -894,6 +1648,19 @@ TXT_CONNECT_PROTOCOL
   Dutch = Verbinden met protocol
   Finnish = Yhdistä protokollalla
   Spanish = Conectar con protocolo
+  Polish = Protokół połączenia
+  Hindi = कनेक्शन प्रोटोकॉल
+  Norwegian = Tilkoblingsprotokoll
+  Czech = Protokol připojení
+  Turkish = Bağlantı protokolü
+  Danish = Forbindelsesprotokol
+  Serbian (Latin) = Protokol povezivanja
+  Greek = Πρωτόκολλο σύνδεσης
+  Ukrainian = Протокол підключення
+  Portuguese (Brazil) = Protocolo de conexão
+  Hebrew = פרוטוקול חיבור
+  Bulgarian = Протокол за свързване
+  Hungarian = Csatlakozási protokoll
 
 TXT_CONNECT_TIMEOUT
   English = Connection timed out
@@ -909,6 +1676,19 @@ TXT_CONNECT_TIMEOUT
   Dutch = Verbinding verlopen
   Finnish = Yhteys aikakatkaistiin
   Spanish = Tiempo de conexión agotado
+  Polish = Przekroczono limit czasu połączenia
+  Hindi = कनेक्शन की समय सीमा समाप्त हो गई
+  Norwegian = Tilkoblingen fikk tidsavbrudd
+  Czech = Vypršel časový limit připojení
+  Turkish = Bağlantı zaman aşımına uğradı
+  Danish = Forbindelsen fik timeout
+  Serbian (Latin) = Vreme za povezivanje je isteklo
+  Greek = Έληξε ο χρόνος αναμονής σύνδεσης
+  Ukrainian = Час очікування підключення минув
+  Portuguese (Brazil) = Tempo limite de conexão excedido
+  Hebrew = תם הזמן שהוקצב לחיבור
+  Bulgarian = Времето за свързване изтече
+  Hungarian = A csatlakozási időkorlát lejárt
 
 TXT_COPY
   English = Copy
@@ -924,6 +1704,19 @@ TXT_COPY
   Dutch = Kopiëren
   Finnish = Kopioi
   Spanish = Copiar
+  Polish = Kopiuj
+  Hindi = कॉपी करें
+  Norwegian = Kopier
+  Czech = Kopírovat
+  Turkish = Kopyala
+  Danish = Kopiér
+  Serbian (Latin) = Kopiraj
+  Greek = Αντιγραφή
+  Ukrainian = Копіювати
+  Portuguese (Brazil) = Copiar
+  Hebrew = העתקה
+  Bulgarian = Копиране
+  Hungarian = Másolás
 
 TXT_DEFAULT_SERVER
   English = Global random
@@ -939,6 +1732,19 @@ TXT_DEFAULT_SERVER
   Dutch = Wereldwijd willekeurig
   Finnish = Maailmanlaajuinen satunnainen
   Spanish = Aleatorio global
+  Polish = Losowy globalnie
+  Hindi = विश्वभर से यादृच्छिक
+  Norwegian = Tilfeldig globalt
+  Czech = Náhodný globální
+  Turkish = Küresel rastgele
+  Danish = Globalt tilfældig
+  Serbian (Latin) = Globalno nasumično
+  Greek = Τυχαία παγκοσμίως
+  Ukrainian = Випадковий глобальний
+  Portuguese (Brazil) = Aleatório global
+  Hebrew = אקראי מכל העולם
+  Bulgarian = Случаен глобален
+  Hungarian = Véletlenszerű világszerte
 
 TXT_DISABLE_IPV6
   English = Disable IPv6
@@ -954,6 +1760,19 @@ TXT_DISABLE_IPV6
   Dutch = IPv6 uitschakelen
   Finnish = Poista IPv6 käytöstä
   Spanish = Desactivar IPv6
+  Polish = Wyłącz IPv6
+  Hindi = IPv6 बंद करें
+  Norwegian = Deaktiver IPv6
+  Czech = Zakázat IPv6
+  Turkish = IPv6'yı devre dışı bırak
+  Danish = Deaktivér IPv6
+  Serbian (Latin) = Isključi IPv6
+  Greek = Απενεργοποίηση IPv6
+  Ukrainian = Вимкнути IPv6
+  Portuguese (Brazil) = Desativar IPv6
+  Hebrew = השבתת IPv6
+  Bulgarian = Изключване на IPv6
+  Hungarian = IPv6 letiltása
 
 TXT_DISABLING_IPV6
   English = Disabling IPv6
@@ -969,6 +1788,19 @@ TXT_DISABLING_IPV6
   Dutch = IPv6 uitschakelen
   Finnish = Poistetaan IPv6 käytöstä
   Spanish = Desactivando IPv6
+  Polish = Wyłączanie IPv6
+  Hindi = IPv6 बंद किया जा रहा है
+  Norwegian = Deaktiverer IPv6
+  Czech = Zakazování IPv6
+  Turkish = IPv6 devre dışı bırakılıyor
+  Danish = Deaktiverer IPv6
+  Serbian (Latin) = Isključivanje IPv6
+  Greek = Απενεργοποίηση IPv6 σε εξέλιξη
+  Ukrainian = Вимкнення IPv6
+  Portuguese (Brazil) = Desativando IPv6
+  Hebrew = משבית את IPv6
+  Bulgarian = IPv6 се изключва
+  Hungarian = IPv6 letiltása folyamatban
 
 TXT_DISCONNECT
   English = Disconnect
@@ -984,6 +1816,19 @@ TXT_DISCONNECT
   Dutch = Verbreken
   Finnish = Katkaise
   Spanish = Desconectar
+  Polish = Rozłącz
+  Hindi = डिस्कनेक्ट करें
+  Norwegian = Koble fra
+  Czech = Odpojit
+  Turkish = Bağlantıyı kes
+  Danish = Afbryd forbindelse
+  Serbian (Latin) = Prekini vezu
+  Greek = Αποσύνδεση
+  Ukrainian = Відключити
+  Portuguese (Brazil) = Desconectar
+  Hebrew = ניתוק
+  Bulgarian = Прекъсване на връзката
+  Hungarian = Kapcsolat bontása
 
 TXT_DISCONNECTED
   English = Disconnected.
@@ -999,6 +1844,19 @@ TXT_DISCONNECTED
   Dutch = Verbinding verbroken.
   Finnish = Yhteys katkaistu.
   Spanish = Desconectado.
+  Polish = Rozłączono.
+  Hindi = कनेक्शन टूट गया।
+  Norwegian = Frakoblet.
+  Czech = Odpojeno.
+  Turkish = Bağlantı kesildi.
+  Danish = Forbindelse afbrudt.
+  Serbian (Latin) = Veza je prekinuta.
+  Greek = Αποσυνδέθηκε.
+  Ukrainian = Відключено.
+  Portuguese (Brazil) = Desconectado.
+  Hebrew = החיבור נותק.
+  Bulgarian = Връзката е прекъсната.
+  Hungarian = Kapcsolat bontva.
 
 TXT_DISCONNECTING
   English = Disconnecting
@@ -1014,6 +1872,19 @@ TXT_DISCONNECTING
   Dutch = Verbinding verbreken
   Finnish = Katkaistaan yhteyttä
   Spanish = Desconectando
+  Polish = Rozłączanie
+  Hindi = कनेक्शन तोड़ा जा रहा है
+  Norwegian = Kobler fra
+  Czech = Odpojování
+  Turkish = Bağlantı kesiliyor
+  Danish = Afbryder forbindelse
+  Serbian (Latin) = Prekidanje veze
+  Greek = Αποσύνδεση σε εξέλιξη
+  Ukrainian = Відключення
+  Portuguese (Brazil) = Desconectando
+  Hebrew = מתבצע ניתוק
+  Bulgarian = Връзката се прекъсва
+  Hungarian = Kapcsolat bontása folyamatban
 
 TXT_DNS_LEAK
   English = Enable DNS leak prevention
@@ -1029,6 +1900,19 @@ TXT_DNS_LEAK
   Dutch = DNS-lekbescherming inschakelen
   Finnish = Ota DNS-vuotonsuojaus käyttöön
   Spanish = Activar prevención de fugas DNS
+  Polish = Włącz ochronę przed wyciekami DNS
+  Hindi = DNS लीक से सुरक्षा चालू करें
+  Norwegian = Aktiver beskyttelse mot DNS-lekkasjer
+  Czech = Zapnout ochranu proti úniku DNS
+  Turkish = DNS sızıntı korumasını etkinleştir
+  Danish = Aktivér beskyttelse mod DNS-lækager
+  Serbian (Latin) = Uključi zaštitu od curenja DNS-a
+  Greek = Ενεργοποίηση προστασίας από διαρροές DNS
+  Ukrainian = Увімкнути захист від витоків DNS
+  Portuguese (Brazil) = Ativar proteção contra vazamentos de DNS
+  Hebrew = הפעלת הגנה מפני דליפות DNS
+  Bulgarian = Включване на защита от изтичане на DNS
+  Hungarian = DNS-szivárgás elleni védelem engedélyezése
 
 TXT_DONE
   English = Done.
@@ -1044,6 +1928,19 @@ TXT_DONE
   Dutch = Klaar.
   Finnish = Valmis.
   Spanish = Hecho.
+  Polish = Gotowe.
+  Hindi = पूरा हुआ।
+  Norwegian = Ferdig.
+  Czech = Hotovo.
+  Turkish = Tamamlandı.
+  Danish = Færdig.
+  Serbian (Latin) = Gotovo.
+  Greek = Ολοκληρώθηκε.
+  Ukrainian = Готово.
+  Portuguese (Brazil) = Concluído.
+  Hebrew = הושלם.
+  Bulgarian = Готово.
+  Hungarian = Kész.
 
 TXT_DOWNLOADED
   English = Downloaded
@@ -1059,6 +1956,19 @@ TXT_DOWNLOADED
   Dutch = Gedownload
   Finnish = Ladattu
   Spanish = Descargado
+  Polish = Pobrano
+  Hindi = डाउनलोड पूरा हुआ
+  Norwegian = Lastet ned
+  Czech = Staženo
+  Turkish = İndirildi
+  Danish = Downloadet
+  Serbian (Latin) = Preuzeto
+  Greek = Η λήψη ολοκληρώθηκε
+  Ukrainian = Завантажено
+  Portuguese (Brazil) = Baixado
+  Hebrew = ההורדה הושלמה
+  Bulgarian = Изтеглено
+  Hungarian = Letöltve
 
 TXT_DOWNLOADING
   English = Downloading
@@ -1074,6 +1984,19 @@ TXT_DOWNLOADING
   Dutch = Downloaden
   Finnish = Ladataan
   Spanish = Descargando
+  Polish = Pobieranie
+  Hindi = डाउनलोड हो रहा है
+  Norwegian = Laster ned
+  Czech = Stahování
+  Turkish = İndiriliyor
+  Danish = Downloader
+  Serbian (Latin) = Preuzimanje
+  Greek = Λήψη σε εξέλιξη
+  Ukrainian = Завантаження
+  Portuguese (Brazil) = Baixando
+  Hebrew = מתבצעת הורדה
+  Bulgarian = Изтегляне
+  Hungarian = Letöltés
 
 TXT_DOWNLOADING_LATEST
   English = Downloading latest widget installer
@@ -1089,6 +2012,19 @@ TXT_DOWNLOADING_LATEST
   Dutch = Nieuwste widgetinstallatieprogramma downloaden
   Finnish = Ladataan uusinta widget-asennusohjelmaa
   Spanish = Descargando el instalador más reciente del widget
+  Polish = Pobieranie najnowszego instalatora klienta
+  Hindi = क्लाइंट का नवीनतम इंस्टॉलर डाउनलोड हो रहा है
+  Norwegian = Laster ned nyeste klientinstallasjon
+  Czech = Stahování nejnovějšího instalátoru klienta
+  Turkish = En yeni istemci yükleyicisi indiriliyor
+  Danish = Downloader nyeste klientinstallationsprogram
+  Serbian (Latin) = Preuzimanje najnovijeg instalacionog programa klijenta
+  Greek = Λήψη του πιο πρόσφατου προγράμματος εγκατάστασης της εφαρμογής
+  Ukrainian = Завантаження найновішого інсталятора клієнта
+  Portuguese (Brazil) = Baixando o instalador mais recente do cliente
+  Hebrew = מוריד את תוכנת ההתקנה העדכנית של היישום
+  Bulgarian = Изтегляне на най-новия инсталатор на клиента
+  Hungarian = A legújabb kliens telepítőjének letöltése
 
 TXT_DOWNLOAD_VERIFIED
   English = Downloaded file verified correctly.
@@ -1104,6 +2040,19 @@ TXT_DOWNLOAD_VERIFIED
   Dutch = Gedownload bestand correct geverifieerd.
   Finnish = Ladattu tiedosto vahvistettiin onnistuneesti.
   Spanish = Archivo descargado verificado correctamente.
+  Polish = Pobrany plik zweryfikowano poprawnie.
+  Hindi = डाउनलोड की गई फ़ाइल का सत्यापन सफल रहा।
+  Norwegian = Nedlastet fil ble verifisert.
+  Czech = Stažený soubor byl úspěšně ověřen.
+  Turkish = İndirilen dosya başarıyla doğrulandı.
+  Danish = Den downloadede fil blev verificeret korrekt.
+  Serbian (Latin) = Preuzeta datoteka je uspešno proverena.
+  Greek = Το ληφθέν αρχείο επαληθεύτηκε επιτυχώς.
+  Ukrainian = Завантажений файл успішно перевірено.
+  Portuguese (Brazil) = Arquivo baixado verificado com sucesso.
+  Hebrew = הקובץ שהורד אומת בהצלחה.
+  Bulgarian = Изтегленият файл е успешно проверен.
+  Hungarian = A letöltött fájl ellenőrzése sikeres.
 
 TXT_ENABLE_ADBLOCK
   English = Block intrusive ads/trackers
@@ -1119,6 +2068,19 @@ TXT_ENABLE_ADBLOCK
   Dutch = Opdringerige advertenties/trackers blokkeren
   Finnish = Estä häiritsevät mainokset/seurannat
   Spanish = Bloquear anuncios/rastreadores intrusivos
+  Polish = Blokuj natrętne reklamy i trackery
+  Hindi = दखल देने वाले विज्ञापन और ट्रैकर ब्लॉक करें
+  Norwegian = Blokker påtrengende annonser/sporere
+  Czech = Blokovat obtěžující reklamy a sledovací prvky
+  Turkish = Rahatsız edici reklamları ve izleyicileri engelle
+  Danish = Blokér påtrængende reklamer/sporingsværktøjer
+  Serbian (Latin) = Blokiraj nametljive reklame i pratioce
+  Greek = Αποκλεισμός ενοχλητικών διαφημίσεων και ιχνηλατών
+  Ukrainian = Блокувати нав’язливу рекламу та трекери
+  Portuguese (Brazil) = Bloquear anúncios e rastreadores intrusivos
+  Hebrew = חסימת פרסומות ורכיבי מעקב פולשניים
+  Bulgarian = Блокиране на натрапчиви реклами и тракери
+  Hungarian = Tolakodó hirdetések és nyomkövetők blokkolása
 
 TXT_ENABLE_TUNNELCRACK
   English = Block access to local network (TunnelCrack protection)
@@ -1134,6 +2096,19 @@ TXT_ENABLE_TUNNELCRACK
   Dutch = Toegang tot lokaal netwerk blokkeren (TunnelCrack-bescherming)
   Finnish = Estä pääsy paikallisverkkoon (TunnelCrack-suojaus)
   Spanish = Bloquear acceso a la red local (protección TunnelCrack)
+  Polish = Blokuj dostęp do sieci lokalnej (ochrona TunnelCrack)
+  Hindi = स्थानीय नेटवर्क की पहुँच ब्लॉक करें (TunnelCrack से सुरक्षा)
+  Norwegian = Blokker tilgang til lokalt nettverk (TunnelCrack-beskyttelse)
+  Czech = Blokovat přístup k místní síti (ochrana TunnelCrack)
+  Turkish = Yerel ağa erişimi engelle (TunnelCrack koruması)
+  Danish = Blokér adgang til lokalt netværk (TunnelCrack-beskyttelse)
+  Serbian (Latin) = Blokiraj pristup lokalnoj mreži (TunnelCrack zaštita)
+  Greek = Αποκλεισμός πρόσβασης στο τοπικό δίκτυο (προστασία TunnelCrack)
+  Ukrainian = Блокувати доступ до локальної мережі (захист TunnelCrack)
+  Portuguese (Brazil) = Bloquear acesso à rede local (proteção TunnelCrack)
+  Hebrew = חסימת גישה לרשת המקומית (הגנת TunnelCrack)
+  Bulgarian = Блокиране на достъпа до локалната мрежа (защита TunnelCrack)
+  Hungarian = Helyi hálózat elérésének tiltása (TunnelCrack-védelem)
 
 TXT_EXIT
   English = Exit
@@ -1149,6 +2124,19 @@ TXT_EXIT
   Dutch = Afsluiten
   Finnish = Poistu
   Spanish = Salir
+  Polish = Zakończ
+  Hindi = बाहर निकलें
+  Norwegian = Avslutt
+  Czech = Ukončit
+  Turkish = Çıkış
+  Danish = Afslut
+  Serbian (Latin) = Izlaz
+  Greek = Έξοδος
+  Ukrainian = Вихід
+  Portuguese (Brazil) = Sair
+  Hebrew = יציאה
+  Bulgarian = Изход
+  Hungarian = Kilépés
 
 TXT_EXITING
   English = Exiting
@@ -1164,6 +2152,19 @@ TXT_EXITING
   Dutch = Afsluiten
   Finnish = Poistutaan
   Spanish = Saliendo
+  Polish = Zamykanie
+  Hindi = बंद हो रहा है
+  Norwegian = Avslutter
+  Czech = Ukončování
+  Turkish = Çıkılıyor
+  Danish = Afslutter
+  Serbian (Latin) = Izlazak
+  Greek = Τερματισμός
+  Ukrainian = Завершення роботи
+  Portuguese (Brazil) = Saindo
+  Hebrew = מתבצעת יציאה
+  Bulgarian = Затваряне
+  Hungarian = Kilépés folyamatban
 
 TXT_FAILED_TO_START
   English = Failed to start
@@ -1179,6 +2180,19 @@ TXT_FAILED_TO_START
   Dutch = Starten mislukt
   Finnish = Käynnistys epäonnistui
   Spanish = Error al iniciar
+  Polish = Nie udało się uruchomić
+  Hindi = शुरू नहीं हो सका
+  Norwegian = Kunne ikke starte
+  Czech = Spuštění se nezdařilo
+  Turkish = Başlatılamadı
+  Danish = Kunne ikke starte
+  Serbian (Latin) = Pokretanje nije uspelo
+  Greek = Αποτυχία εκκίνησης
+  Ukrainian = Не вдалося запустити
+  Portuguese (Brazil) = Falha ao iniciar
+  Hebrew = ההפעלה נכשלה
+  Bulgarian = Неуспешно стартиране
+  Hungarian = Az indítás sikertelen
 
 TXT_HERE
   English = here
@@ -1194,6 +2208,19 @@ TXT_HERE
   Dutch = hier
   Finnish = täällä
   Spanish = aquí
+  Polish = tutaj
+  Hindi = यहाँ
+  Norwegian = her
+  Czech = zde
+  Turkish = burada
+  Danish = her
+  Serbian (Latin) = ovde
+  Greek = εδώ
+  Ukrainian = тут
+  Portuguese (Brazil) = aqui
+  Hebrew = כאן
+  Bulgarian = тук
+  Hungarian = itt
 
 TXT_KILLSWITCH_ENABLE
   English = Enable killswitch
@@ -1209,6 +2236,19 @@ TXT_KILLSWITCH_ENABLE
   Dutch = Killswitch inschakelen
   Finnish = Ota kill switch käyttöön
   Spanish = Activar killswitch
+  Polish = Włącz kill switch
+  Hindi = किल स्विच चालू करें
+  Norwegian = Aktiver kill switch
+  Czech = Zapnout kill switch
+  Turkish = Kill switch'i etkinleştir
+  Danish = Aktivér kill switch
+  Serbian (Latin) = Uključi kill switch
+  Greek = Ενεργοποίηση kill switch
+  Ukrainian = Увімкнути kill switch
+  Portuguese (Brazil) = Ativar kill switch
+  Hebrew = הפעלת מתג הניתוק (kill switch)
+  Bulgarian = Включване на kill switch
+  Hungarian = Kill switch engedélyezése
 
 TXT_KILLSWITCH_EXPORTING_RULES
   English = Kill switch - Exporting rules
@@ -1224,6 +2264,19 @@ TXT_KILLSWITCH_EXPORTING_RULES
   Dutch = Killswitch - regels exporteren
   Finnish = Kill switch - viedään sääntöjä
   Spanish = Killswitch - exportando reglas
+  Polish = Kill switch - eksportowanie reguł
+  Hindi = किल स्विच - नियम निर्यात किए जा रहे हैं
+  Norwegian = Kill switch - eksporterer regler
+  Czech = Kill switch - export pravidel
+  Turkish = Kill switch - kurallar dışa aktarılıyor
+  Danish = Kill switch - eksporterer regler
+  Serbian (Latin) = Kill switch - izvoz pravila
+  Greek = Kill switch - εξαγωγή κανόνων
+  Ukrainian = Kill switch - експорт правил
+  Portuguese (Brazil) = Kill switch - exportando regras
+  Hebrew = מתג ניתוק - ייצוא כללים
+  Bulgarian = Kill switch - експортиране на правила
+  Hungarian = Kill switch - szabályok exportálása
 
 TXT_KILLSWITCH_CLEARING_EXISTING_RULES
   English = Kill switch - Clearing existing rules
@@ -1239,6 +2292,19 @@ TXT_KILLSWITCH_CLEARING_EXISTING_RULES
   Dutch = Killswitch - bestaande regels wissen
   Finnish = Kill switch - tyhjennetään nykyisiä sääntöjä
   Spanish = Killswitch - eliminando reglas existentes
+  Polish = Kill switch - usuwanie istniejących reguł
+  Hindi = किल स्विच - मौजूदा नियम हटाए जा रहे हैं
+  Norwegian = Kill switch - fjerner eksisterende regler
+  Czech = Kill switch - odstraňování stávajících pravidel
+  Turkish = Kill switch - mevcut kurallar temizleniyor
+  Danish = Kill switch - fjerner eksisterende regler
+  Serbian (Latin) = Kill switch - uklanjanje postojećih pravila
+  Greek = Kill switch - εκκαθάριση υπαρχόντων κανόνων
+  Ukrainian = Kill switch - очищення наявних правил
+  Portuguese (Brazil) = Kill switch - removendo regras existentes
+  Hebrew = מתג ניתוק - ניקוי כללים קיימים
+  Bulgarian = Kill switch - премахване на съществуващи правила
+  Hungarian = Kill switch - meglévő szabályok törlése
 
 TXT_KILLSWITCH_BLOCKING_EVERYTHING
   English = Kill switch - Blocking everything by default
@@ -1254,6 +2320,19 @@ TXT_KILLSWITCH_BLOCKING_EVERYTHING
   Dutch = Killswitch - standaard alles blokkeren
   Finnish = Kill switch - estetään oletuksena kaikki
   Spanish = Killswitch - bloqueando todo por defecto
+  Polish = Kill switch - domyślne blokowanie wszystkiego
+  Hindi = किल स्विच - डिफ़ॉल्ट रूप से सब कुछ ब्लॉक किया जा रहा है
+  Norwegian = Kill switch - blokkerer alt som standard
+  Czech = Kill switch - výchozí blokování všeho
+  Turkish = Kill switch - varsayılan olarak her şey engelleniyor
+  Danish = Kill switch - blokerer alt som standard
+  Serbian (Latin) = Kill switch - podrazumevano blokiranje svega
+  Greek = Kill switch - αποκλεισμός όλων από προεπιλογή
+  Ukrainian = Kill switch - блокування всього за замовчуванням
+  Portuguese (Brazil) = Kill switch - bloqueando tudo por padrão
+  Hebrew = מתג ניתוק - חסימת הכול כברירת מחדל
+  Bulgarian = Kill switch - блокиране на всичко по подразбиране
+  Hungarian = Kill switch - alapértelmezésben minden tiltása
 
 TXT_KILLSWITCH_WHITELISTING_DHCP
   English = Kill switch - Whitelisting DHCP
@@ -1269,6 +2348,19 @@ TXT_KILLSWITCH_WHITELISTING_DHCP
   Dutch = Killswitch - DHCP toestaan
   Finnish = Kill switch - sallitaan DHCP
   Spanish = Killswitch - añadiendo DHCP a la lista permitida
+  Polish = Kill switch - zezwalanie na DHCP
+  Hindi = किल स्विच - DHCP को अनुमति दी जा रही है
+  Norwegian = Kill switch - tillater DHCP
+  Czech = Kill switch - povolování DHCP
+  Turkish = Kill switch - DHCP'ye izin veriliyor
+  Danish = Kill switch - tillader DHCP
+  Serbian (Latin) = Kill switch - dozvoljavanje DHCP-a
+  Greek = Kill switch - αποδοχή DHCP
+  Ukrainian = Kill switch - дозвіл DHCP
+  Portuguese (Brazil) = Kill switch - permitindo DHCP
+  Hebrew = מתג ניתוק - מתן הרשאה ל-DHCP
+  Bulgarian = Kill switch - разрешаване на DHCP
+  Hungarian = Kill switch - DHCP engedélyezése
 
 TXT_KILLSWITCH_ALLOWING_LAN
   English = Kill switch - Allowing local network
@@ -1284,6 +2376,19 @@ TXT_KILLSWITCH_ALLOWING_LAN
   Dutch = Killswitch - lokaal netwerk toestaan
   Finnish = Kill switch - sallitaan paikallisverkko
   Spanish = Killswitch - permitiendo red local
+  Polish = Kill switch - zezwalanie na sieć lokalną
+  Hindi = किल स्विच - स्थानीय नेटवर्क को अनुमति दी जा रही है
+  Norwegian = Kill switch - tillater lokalt nettverk
+  Czech = Kill switch - povolování místní sítě
+  Turkish = Kill switch - yerel ağa izin veriliyor
+  Danish = Kill switch - tillader lokalt netværk
+  Serbian (Latin) = Kill switch - dozvoljavanje lokalne mreže
+  Greek = Kill switch - αποδοχή τοπικού δικτύου
+  Ukrainian = Kill switch - дозвіл локальної мережі
+  Portuguese (Brazil) = Kill switch - permitindo rede local
+  Hebrew = מתג ניתוק - מתן גישה לרשת המקומית
+  Bulgarian = Kill switch - разрешаване на локалната мрежа
+  Hungarian = Kill switch - helyi hálózat engedélyezése
 
 TXT_KILLSWITCH_WHITELISTING_PROGRAMS
   English = Kill switch - Whitelisting programs
@@ -1299,6 +2404,19 @@ TXT_KILLSWITCH_WHITELISTING_PROGRAMS
   Dutch = Killswitch - programma’s toestaan
   Finnish = Kill switch - sallitaan ohjelmat
   Spanish = Killswitch - añadiendo programas a la lista permitida
+  Polish = Kill switch - zezwalanie na programy
+  Hindi = किल स्विच - प्रोग्रामों को अनुमति दी जा रही है
+  Norwegian = Kill switch - tillater programmer
+  Czech = Kill switch - povolování programů
+  Turkish = Kill switch - programlara izin veriliyor
+  Danish = Kill switch - tillader programmer
+  Serbian (Latin) = Kill switch - dozvoljavanje programa
+  Greek = Kill switch - αποδοχή προγραμμάτων
+  Ukrainian = Kill switch - дозвіл програм
+  Portuguese (Brazil) = Kill switch - permitindo programas
+  Hebrew = מתג ניתוק - מתן הרשאה לתוכניות
+  Bulgarian = Kill switch - разрешаване на програми
+  Hungarian = Kill switch - programok engedélyezése
 
 TXT_KILLSWITCH_WHITELISTING_VPN_IPS
   English = Kill switch - Whitelisting VPN IPs
@@ -1314,6 +2432,19 @@ TXT_KILLSWITCH_WHITELISTING_VPN_IPS
   Dutch = Killswitch - VPN-IP’s toestaan
   Finnish = Kill switch - sallitaan VPN-IP-osoitteet
   Spanish = Killswitch - añadiendo IP de VPN a la lista permitida
+  Polish = Kill switch - zezwalanie na adresy IP VPN
+  Hindi = किल स्विच - VPN के IP पतों को अनुमति दी जा रही है
+  Norwegian = Kill switch - tillater VPN-IP-adresser
+  Czech = Kill switch - povolování IP adres VPN
+  Turkish = Kill switch - VPN IP adreslerine izin veriliyor
+  Danish = Kill switch - tillader VPN-IP-adresser
+  Serbian (Latin) = Kill switch - dozvoljavanje VPN IP adresa
+  Greek = Kill switch - αποδοχή διευθύνσεων IP του VPN
+  Ukrainian = Kill switch - дозвіл IP-адрес VPN
+  Portuguese (Brazil) = Kill switch - permitindo endereços IP da VPN
+  Hebrew = מתג ניתוק - מתן הרשאה לכתובות IP של ה-VPN
+  Bulgarian = Kill switch - разрешаване на VPN IP адреси
+  Hungarian = Kill switch - VPN IP-címek engedélyezése
 
 TXT_KILLSWITCH_WHITELISTING_STATIC_IPS
   English = Kill switch - Whitelisting static IPs
@@ -1329,6 +2460,19 @@ TXT_KILLSWITCH_WHITELISTING_STATIC_IPS
   Dutch = Killswitch - statische IP’s toestaan
   Finnish = Kill switch - sallitaan staattiset IP-osoitteet
   Spanish = Killswitch - añadiendo IP estáticas a la lista permitida
+  Polish = Kill switch - zezwalanie na statyczne adresy IP
+  Hindi = किल स्विच - स्थिर IP पतों को अनुमति दी जा रही है
+  Norwegian = Kill switch - tillater statiske IP-adresser
+  Czech = Kill switch - povolování statických IP adres
+  Turkish = Kill switch - statik IP adreslerine izin veriliyor
+  Danish = Kill switch - tillader statiske IP-adresser
+  Serbian (Latin) = Kill switch - dozvoljavanje statičkih IP adresa
+  Greek = Kill switch - αποδοχή στατικών διευθύνσεων IP
+  Ukrainian = Kill switch - дозвіл статичних IP-адрес
+  Portuguese (Brazil) = Kill switch - permitindo endereços IP estáticos
+  Hebrew = מתג ניתוק - מתן הרשאה לכתובות IP סטטיות
+  Bulgarian = Kill switch - разрешаване на статични IP адреси
+  Hungarian = Kill switch - statikus IP-címek engedélyezése
 
 TXT_KILLSWITCH_ADDING_VPN_DNS_RULES
   English = Kill switch - Adding VPN DNS rules
@@ -1344,6 +2488,19 @@ TXT_KILLSWITCH_ADDING_VPN_DNS_RULES
   Dutch = Killswitch - VPN-DNS-regels toevoegen
   Finnish = Kill switch - lisätään VPN-DNS-sääntöjä
   Spanish = Killswitch - añadiendo reglas DNS de VPN
+  Polish = Kill switch - dodawanie reguł DNS VPN
+  Hindi = किल स्विच - VPN के DNS नियम जोड़े जा रहे हैं
+  Norwegian = Kill switch - legger til VPN-DNS-regler
+  Czech = Kill switch - přidávání pravidel DNS VPN
+  Turkish = Kill switch - VPN DNS kuralları ekleniyor
+  Danish = Kill switch - tilføjer VPN-DNS-regler
+  Serbian (Latin) = Kill switch - dodavanje VPN DNS pravila
+  Greek = Kill switch - προσθήκη κανόνων DNS του VPN
+  Ukrainian = Kill switch - додавання правил DNS VPN
+  Portuguese (Brazil) = Kill switch - adicionando regras de DNS da VPN
+  Hebrew = מתג ניתוק - הוספת כללי DNS של ה-VPN
+  Bulgarian = Kill switch - добавяне на VPN DNS правила
+  Hungarian = Kill switch - VPN DNS-szabályok hozzáadása
 
 TXT_KILLSWITCH_ADDING_INTERNAL_VPN_IP_RULES
   English = Kill switch - Adding internal VPN IP rules
@@ -1359,6 +2516,19 @@ TXT_KILLSWITCH_ADDING_INTERNAL_VPN_IP_RULES
   Dutch = Killswitch - interne VPN-IP-regels toevoegen
   Finnish = Kill switch - lisätään sisäisiä VPN-IP-sääntöjä
   Spanish = Killswitch - añadiendo reglas IP internas de VPN
+  Polish = Kill switch - dodawanie reguł wewnętrznych adresów IP VPN
+  Hindi = किल स्विच - VPN के आंतरिक IP पतों के नियम जोड़े जा रहे हैं
+  Norwegian = Kill switch - legger til regler for interne VPN-IP-adresser
+  Czech = Kill switch - přidávání pravidel pro interní IP adresy VPN
+  Turkish = Kill switch - dahili VPN IP kuralları ekleniyor
+  Danish = Kill switch - tilføjer regler for interne VPN-IP-adresser
+  Serbian (Latin) = Kill switch - dodavanje pravila za interne VPN IP adrese
+  Greek = Kill switch - προσθήκη κανόνων για εσωτερικές IP του VPN
+  Ukrainian = Kill switch - додавання правил для внутрішніх IP-адрес VPN
+  Portuguese (Brazil) = Kill switch - adicionando regras para IPs internos da VPN
+  Hebrew = מתג ניתוק - הוספת כללים לכתובות IP פנימיות של ה-VPN
+  Bulgarian = Kill switch - добавяне на правила за вътрешни VPN IP адреси
+  Hungarian = Kill switch - belső VPN IP-címek szabályainak hozzáadása
 
 TXT_KILLSWITCH_IMPORTED_PREVIOUS_RULES
   English = Imported previous firewall rules
@@ -1374,6 +2544,19 @@ TXT_KILLSWITCH_IMPORTED_PREVIOUS_RULES
   Dutch = Vorige firewallregels geïmporteerd
   Finnish = Aiemmat palomuurisäännöt tuotu
   Spanish = Reglas anteriores del cortafuegos importadas
+  Polish = Zaimportowano poprzednie reguły zapory
+  Hindi = पिछले फ़ायरवॉल नियम आयात किए गए
+  Norwegian = Importerte tidligere brannmurregler
+  Czech = Předchozí pravidla brány firewall byla importována
+  Turkish = Önceki güvenlik duvarı kuralları içe aktarıldı
+  Danish = Tidligere firewallregler importeret
+  Serbian (Latin) = Uvezena prethodna pravila zaštitnog zida
+  Greek = Εισήχθησαν οι προηγούμενοι κανόνες του τείχους προστασίας
+  Ukrainian = Попередні правила брандмауера імпортовано
+  Portuguese (Brazil) = Regras anteriores do firewall importadas
+  Hebrew = כללי חומת האש הקודמים יובאו
+  Bulgarian = Предишните правила на защитната стена са импортирани
+  Hungarian = Korábbi tűzfalszabályok importálva
 
 TXT_KILLSWITCH_IS_ENABLED_DISABLING
   English = Kill switch is enabled, disabling...
@@ -1389,6 +2572,19 @@ TXT_KILLSWITCH_IS_ENABLED_DISABLING
   Dutch = Killswitch is ingeschakeld, uitschakelen...
   Finnish = Kill switch on käytössä, poistetaan käytöstä...
   Spanish = Killswitch activado, desactivando...
+  Polish = Kill switch jest włączony, wyłączanie...
+  Hindi = किल स्विच चालू है, बंद किया जा रहा है...
+  Norwegian = Kill switch er aktivert, deaktiverer...
+  Czech = Kill switch je zapnutý, vypínání...
+  Turkish = Kill switch etkin, devre dışı bırakılıyor...
+  Danish = Kill switch er aktiveret, deaktiverer...
+  Serbian (Latin) = Kill switch je uključen, isključivanje...
+  Greek = Το kill switch είναι ενεργό, απενεργοποιείται...
+  Ukrainian = Kill switch увімкнено, вимкнення...
+  Portuguese (Brazil) = Kill switch ativado, desativando...
+  Hebrew = מתג הניתוק מופעל, מתבצעת השבתה...
+  Bulgarian = Kill switch е включен, изключване...
+  Hungarian = A kill switch engedélyezve van, letiltás...
 
 TXT_KILLSWITCH_RULES_DELETED
   English = Kill switch firewall rules deleted
@@ -1404,6 +2600,19 @@ TXT_KILLSWITCH_RULES_DELETED
   Dutch = Firewallregels van killswitch verwijderd
   Finnish = Kill switchin palomuurisäännöt poistettu
   Spanish = Reglas del cortafuegos del killswitch eliminadas
+  Polish = Usunięto reguły zapory kill switcha
+  Hindi = किल स्विच के फ़ायरवॉल नियम हटाए गए
+  Norwegian = Brannmurregler for kill switch slettet
+  Czech = Pravidla brány firewall pro kill switch byla odstraněna
+  Turkish = Kill switch güvenlik duvarı kuralları silindi
+  Danish = Firewallregler for kill switch slettet
+  Serbian (Latin) = Obrisana pravila zaštitnog zida za kill switch
+  Greek = Διαγράφηκαν οι κανόνες τείχους προστασίας του kill switch
+  Ukrainian = Правила брандмауера для kill switch видалено
+  Portuguese (Brazil) = Regras de firewall do kill switch excluídas
+  Hebrew = כללי חומת האש של מתג הניתוק נמחקו
+  Bulgarian = Правилата на защитната стена за kill switch са изтрити
+  Hungarian = A kill switch tűzfalszabályai törölve
 
 TXT_KILLSWITCH_FW_NOTIFICATIONS_ENABLED
   English = Firewall notifications enabled
@@ -1419,6 +2628,19 @@ TXT_KILLSWITCH_FW_NOTIFICATIONS_ENABLED
   Dutch = Firewallmeldingen ingeschakeld
   Finnish = Palomuurin ilmoitukset käytössä
   Spanish = Notificaciones del cortafuegos activadas
+  Polish = Włączono powiadomienia zapory
+  Hindi = फ़ायरवॉल सूचनाएँ चालू की गईं
+  Norwegian = Brannmurvarsler aktivert
+  Czech = Oznámení brány firewall byla zapnuta
+  Turkish = Güvenlik duvarı bildirimleri etkinleştirildi
+  Danish = Firewallmeddelelser aktiveret
+  Serbian (Latin) = Uključena obaveštenja zaštitnog zida
+  Greek = Ενεργοποιήθηκαν οι ειδοποιήσεις του τείχους προστασίας
+  Ukrainian = Сповіщення брандмауера ввімкнено
+  Portuguese (Brazil) = Notificações do firewall ativadas
+  Hebrew = התראות חומת האש הופעלו
+  Bulgarian = Известията на защитната стена са включени
+  Hungarian = Tűzfalértesítések engedélyezve
 
 TXT_KILLSWITCH_FW_PROFILE_POLICIES_RESTORED
   English = Firewall profile policies restored
@@ -1434,6 +2656,19 @@ TXT_KILLSWITCH_FW_PROFILE_POLICIES_RESTORED
   Dutch = Firewallprofielbeleid hersteld
   Finnish = Palomuuriprofiilien käytännöt palautettu
   Spanish = Directivas de perfil del cortafuegos restauradas
+  Polish = Przywrócono zasady profili zapory
+  Hindi = फ़ायरवॉल प्रोफ़ाइल की नीतियाँ बहाल की गईं
+  Norwegian = Policyer for brannmurprofiler gjenopprettet
+  Czech = Zásady profilů brány firewall byly obnoveny
+  Turkish = Güvenlik duvarı profil ilkeleri geri yüklendi
+  Danish = Politikker for firewallprofiler gendannet
+  Serbian (Latin) = Vraćene politike profila zaštitnog zida
+  Greek = Επαναφέρθηκαν οι πολιτικές προφίλ του τείχους προστασίας
+  Ukrainian = Політики профілів брандмауера відновлено
+  Portuguese (Brazil) = Políticas dos perfis do firewall restauradas
+  Hebrew = מדיניות הפרופילים של חומת האש שוחזרה
+  Bulgarian = Политиките на профилите на защитната стена са възстановени
+  Hungarian = Tűzfalprofilok házirendjei visszaállítva
 
 TXT_LANGUAGE
   English = Language
@@ -1449,6 +2684,19 @@ TXT_LANGUAGE
   Dutch = Taal
   Finnish = Kieli
   Spanish = Idioma
+  Polish = Język
+  Hindi = भाषा
+  Norwegian = Språk
+  Czech = Jazyk
+  Turkish = Dil
+  Danish = Sprog
+  Serbian (Latin) = Jezik
+  Greek = Γλώσσα
+  Ukrainian = Мова
+  Portuguese (Brazil) = Idioma
+  Hebrew = שפה
+  Bulgarian = Език
+  Hungarian = Nyelv
 
 TXT_LOGGING_IN
   English = Logging into cryptostorm
@@ -1464,6 +2712,19 @@ TXT_LOGGING_IN
   Dutch = Aanmelden bij cryptostorm
   Finnish = Kirjaudutaan cryptostormiin
   Spanish = Iniciando sesión en cryptostorm
+  Polish = Logowanie do cryptostorm
+  Hindi = cryptostorm में लॉग इन हो रहा है
+  Norwegian = Logger inn på cryptostorm
+  Czech = Přihlašování do cryptostorm
+  Turkish = cryptostorm'a giriş yapılıyor
+  Danish = Logger ind på cryptostorm
+  Serbian (Latin) = Prijavljivanje na cryptostorm
+  Greek = Είσοδος στο cryptostorm
+  Ukrainian = Вхід до cryptostorm
+  Portuguese (Brazil) = Entrando na cryptostorm
+  Hebrew = מתבצעת כניסה ל-cryptostorm
+  Bulgarian = Влизане в cryptostorm
+  Hungarian = Bejelentkezés a cryptostormba
  
 TXT_MAINWINDOW1
   English = To connect to cryptostorm, provide an access token below.
@@ -1479,6 +2740,19 @@ TXT_MAINWINDOW1
   Dutch = Voer het cryptostorm-token in.
   Finnish = Anna cryptostorm-käyttötunnus.
   Spanish = Introduzca el token de cryptostorm.
+  Polish = Aby połączyć się z cryptostorm, podaj poniżej token dostępu.
+  Hindi = cryptostorm से कनेक्ट करने के लिए नीचे एक्सेस टोकन दर्ज करें।
+  Norwegian = Oppgi et tilgangstoken nedenfor for å koble til cryptostorm.
+  Czech = Pro připojení k cryptostorm zadejte níže přístupový token.
+  Turkish = cryptostorm'a bağlanmak için aşağıya erişim belirtecinizi girin.
+  Danish = Indtast dit cryptostorm-token.
+  Serbian (Latin) = Za povezivanje na cryptostorm unesite pristupni token ispod.
+  Greek = Εισαγάγετε το token του cryptostorm.
+  Ukrainian = Введіть токен доступу до cryptostorm.
+  Portuguese (Brazil) = Insira seu token de acesso ao cryptostorm.
+  Hebrew = כדי להתחבר ל-cryptostorm, יש להזין אסימון גישה למטה.
+  Bulgarian = Въведете токена за cryptostorm.
+  Hungarian = Adja meg a cryptostorm tokenjét.
 
 TXT_MAINWINDOW2
   English = Get an access token
@@ -1494,6 +2768,19 @@ TXT_MAINWINDOW2
   Dutch = Toegangstoken verkrijgen:
   Finnish = Hanki käyttötunnus:
   Spanish = Obtener un token:
+  Polish = Uzyskaj token dostępu
+  Hindi = एक्सेस टोकन प्राप्त करें
+  Norwegian = Skaff et tilgangstoken
+  Czech = Získat přístupový token
+  Turkish = Erişim belirteci alın
+  Danish = Få et adgangstoken
+  Serbian (Latin) = Nabavite pristupni token
+  Greek = Αποκτήστε διακριτικό πρόσβασης
+  Ukrainian = Отримати токен доступу
+  Portuguese (Brazil) = Obter um token de acesso
+  Hebrew = קבלת אסימון גישה
+  Bulgarian = Получаване на токен за достъп
+  Hungarian = Hozzáférési token beszerzése
 
 TXT_MAINWINDOW5
   English = Verify your token
@@ -1509,6 +2796,19 @@ TXT_MAINWINDOW5
   Dutch = Token verifiëren:
   Finnish = Vahvista tunnuksesi:
   Spanish = Verificar su token:
+  Polish = Sprawdź swój token
+  Hindi = अपने टोकन का सत्यापन करें
+  Norwegian = Verifiser tokenet ditt
+  Czech = Ověřit token
+  Turkish = Belirtecinizi doğrulayın
+  Danish = Verificér dit token
+  Serbian (Latin) = Proverite svoj token
+  Greek = Επαληθεύστε το διακριτικό σας
+  Ukrainian = Перевірити свій токен
+  Portuguese (Brazil) = Verificar seu token
+  Hebrew = אימות האסימון שלך
+  Bulgarian = Проверка на вашия токен
+  Hungarian = Token ellenőrzése
 
 TXT_NO_SPLASH
   English = Disable splash image on startup.
@@ -1524,6 +2824,19 @@ TXT_NO_SPLASH
   Dutch = Splashafbeelding bij opstarten uitschakelen.
   Finnish = Poista aloituskuva käytöstä käynnistyksessä.
   Spanish = Desactivar imagen de inicio al arrancar.
+  Polish = Wyłącz ekran powitalny przy uruchamianiu.
+  Hindi = शुरू होने पर स्वागत चित्र न दिखाएँ।
+  Norwegian = Deaktiver oppstartsbildet.
+  Czech = Zakázat úvodní obrázek při spuštění.
+  Turkish = Başlangıç ekranını devre dışı bırak.
+  Danish = Deaktivér startbilledet.
+  Serbian (Latin) = Isključi početni ekran pri pokretanju.
+  Greek = Απενεργοποίηση της εικόνας κατά την εκκίνηση.
+  Ukrainian = Вимкнути заставку під час запуску.
+  Portuguese (Brazil) = Desativar a imagem de abertura na inicialização.
+  Hebrew = השבתת תמונת הפתיחה בעת ההפעלה.
+  Bulgarian = Изключване на началното изображение при стартиране.
+  Hungarian = Indítókép letiltása indításkor.
 
 TXT_NOT_CONNECTED
   English = Not connected
@@ -1539,6 +2852,19 @@ TXT_NOT_CONNECTED
   Dutch = Niet verbonden
   Finnish = Ei yhteyttä
   Spanish = No conectado
+  Polish = Brak połączenia
+  Hindi = कनेक्ट नहीं है
+  Norwegian = Ikke tilkoblet
+  Czech = Nepřipojeno
+  Turkish = Bağlı değil
+  Danish = Ikke forbundet
+  Serbian (Latin) = Nije povezano
+  Greek = Χωρίς σύνδεση
+  Ukrainian = Не підключено
+  Portuguese (Brazil) = Não conectado
+  Hebrew = לא מחובר
+  Bulgarian = Няма връзка
+  Hungarian = Nincs kapcsolat
 
 TXT_OPTIONS
   English = Options
@@ -1554,6 +2880,19 @@ TXT_OPTIONS
   Dutch = Opties
   Finnish = Asetukset
   Spanish = Opciones
+  Polish = Opcje
+  Hindi = विकल्प
+  Norwegian = Innstillinger
+  Czech = Možnosti
+  Turkish = Seçenekler
+  Danish = Indstillinger
+  Serbian (Latin) = Opcije
+  Greek = Επιλογές
+  Ukrainian = Параметри
+  Portuguese (Brazil) = Opções
+  Hebrew = אפשרויות
+  Bulgarian = Настройки
+  Hungarian = Beállítások
 
 TXT_PASTE
   English = Paste
@@ -1569,6 +2908,19 @@ TXT_PASTE
   Dutch = Plakken
   Finnish = Liitä
   Spanish = Pegar
+  Polish = Wklej
+  Hindi = पेस्ट करें
+  Norwegian = Lim inn
+  Czech = Vložit
+  Turkish = Yapıştır
+  Danish = Indsæt
+  Serbian (Latin) = Nalepi
+  Greek = Επικόλληση
+  Ukrainian = Вставити
+  Portuguese (Brazil) = Colar
+  Hebrew = הדבקה
+  Bulgarian = Поставяне
+  Hungarian = Beillesztés
 
 TXT_RANDOM_PORT
   English = Random port
@@ -1584,10 +2936,23 @@ TXT_RANDOM_PORT
   Dutch = Willekeurige poort
   Finnish = Satunnainen portti
   Spanish = Puerto aleatorio
+  Polish = Losowy port
+  Hindi = यादृच्छिक पोर्ट
+  Norwegian = Tilfeldig port
+  Czech = Náhodný port
+  Turkish = Rastgele port
+  Danish = Tilfældig port
+  Serbian (Latin) = Nasumičan port
+  Greek = Τυχαία θύρα
+  Ukrainian = Випадковий порт
+  Portuguese (Brazil) = Porta aleatória
+  Hebrew = יציאה אקראית
+  Bulgarian = Случаен порт
+  Hungarian = Véletlenszerű port
 
 TXT_SAVE
   English = Save?
-  Japanese = セーブしますか？
+  Japanese = 保存？
   Swedish = Spara?
   Italian = Salvare?
   Russian = Сохранить?
@@ -1599,6 +2964,19 @@ TXT_SAVE
   Dutch = Opslaan?
   Finnish = Tallenna?
   Spanish = ¿Guardar?
+  Polish = Zapisać?
+  Hindi = सहेजें?
+  Norwegian = Lagre?
+  Czech = Uložit?
+  Turkish = Kaydet?
+  Danish = Gem?
+  Serbian (Latin) = Sačuvati?
+  Greek = Αποθήκευση;
+  Ukrainian = Зберегти?
+  Portuguese (Brazil) = Salvar?
+  Hebrew = לשמור?
+  Bulgarian = Запазване?
+  Hungarian = Mentés?
 
 TXT_SECURITY
   English = Security
@@ -1614,6 +2992,19 @@ TXT_SECURITY
   Dutch = Beveiliging
   Finnish = Suojaus
   Spanish = Seguridad
+  Polish = Bezpieczeństwo
+  Hindi = सुरक्षा
+  Norwegian = Sikkerhet
+  Czech = Zabezpečení
+  Turkish = Güvenlik
+  Danish = Sikkerhed
+  Serbian (Latin) = Bezbednost
+  Greek = Ασφάλεια
+  Ukrainian = Безпека
+  Portuguese (Brazil) = Segurança
+  Hebrew = אבטחה
+  Bulgarian = Сигурност
+  Hungarian = Biztonság
 
 TXT_SOCKS_NO_KILLSWITCH
   English = The killswitch will be disabled since a SOCKS proxy is being used
@@ -1629,6 +3020,19 @@ TXT_SOCKS_NO_KILLSWITCH
   Dutch = De killswitch wordt uitgeschakeld omdat er een SOCKS-proxy wordt gebruikt
   Finnish = Kill switch poistetaan käytöstä, koska SOCKS-välityspalvelin on käytössä
   Spanish = El killswitch se desactivará porque se está usando un proxy SOCKS
+  Polish = Kill switch zostanie wyłączony, ponieważ używany jest serwer proxy SOCKS
+  Hindi = SOCKS प्रॉक्सी का उपयोग होने के कारण किल स्विच बंद कर दिया जाएगा
+  Norwegian = Kill switch deaktiveres fordi en SOCKS-proxy brukes
+  Czech = Kill switch bude vypnut, protože se používá proxy SOCKS
+  Turkish = SOCKS proxy kullanıldığı için kill switch devre dışı bırakılacak
+  Danish = Kill switch deaktiveres, fordi der bruges en SOCKS-proxy
+  Serbian (Latin) = Kill switch će biti isključen jer se koristi SOCKS proksi
+  Greek = Το kill switch θα απενεργοποιηθεί επειδή χρησιμοποιείται διακομιστής μεσολάβησης SOCKS
+  Ukrainian = Kill switch буде вимкнено, оскільки використовується проксі SOCKS
+  Portuguese (Brazil) = O kill switch será desativado porque um proxy SOCKS está sendo usado
+  Hebrew = מתג הניתוק יושבת משום שנעשה שימוש בשרת פרוקסי SOCKS
+  Bulgarian = Kill switch ще бъде изключен, тъй като се използва SOCKS прокси
+  Hungarian = A kill switch le lesz tiltva, mert SOCKS-proxy van használatban
 
 TXT_STARTUP
   English = Startup
@@ -1644,6 +3048,19 @@ TXT_STARTUP
   Dutch = Opstarten
   Finnish = Käynnistys
   Spanish = Inicio
+  Polish = Uruchamianie
+  Hindi = स्टार्टअप
+  Norwegian = Oppstart
+  Czech = Spuštění
+  Turkish = Başlangıç
+  Danish = Opstart
+  Serbian (Latin) = Pokretanje
+  Greek = Εκκίνηση
+  Ukrainian = Запуск
+  Portuguese (Brazil) = Inicialização
+  Hebrew = הפעלה
+  Bulgarian = Стартиране
+  Hungarian = Indítás
 
 TXT_SUSPENDING
   English = System entering suspended state
@@ -1659,6 +3076,19 @@ TXT_SUSPENDING
   Dutch = Systeem gaat in slaapstand
   Finnish = Järjestelmä siirtyy keskeytystilaan
   Spanish = El sistema entra en estado suspendido
+  Polish = System przechodzi w stan uśpienia
+  Hindi = सिस्टम स्लीप मोड में जा रहा है
+  Norwegian = Systemet går i hvilemodus
+  Czech = Systém přechází do režimu spánku
+  Turkish = Sistem uyku durumuna geçiyor
+  Danish = Systemet går i slumretilstand
+  Serbian (Latin) = Sistem prelazi u stanje mirovanja
+  Greek = Το σύστημα εισέρχεται σε κατάσταση αναστολής λειτουργίας
+  Ukrainian = Система переходить у режим сну
+  Portuguese (Brazil) = O sistema está entrando em suspensão
+  Hebrew = המערכת נכנסת למצב שינה
+  Bulgarian = Системата преминава в режим на заспиване
+  Hungarian = A rendszer alvó állapotba lép
 
 TXT_TIMEOUT
   English = Timeout
@@ -1674,21 +3104,47 @@ TXT_TIMEOUT
   Dutch = Time-out
   Finnish = Aikakatkaisu
   Spanish = Tiempo agotado
+  Polish = Limit czasu
+  Hindi = समय सीमा
+  Norwegian = Tidsavbrudd
+  Czech = Časový limit
+  Turkish = Zaman aşımı
+  Danish = Timeout
+  Serbian (Latin) = Vremensko ograničenje
+  Greek = Χρονικό όριο
+  Ukrainian = Час очікування
+  Portuguese (Brazil) = Tempo limite
+  Hebrew = זמן קצוב
+  Bulgarian = Време за изчакване
+  Hungarian = Időkorlát
 
 TXT_TOOLTIP_TOKEN
-  English = Token format: xxxx-xxxx-xxxx-xxxx (including dashes)
-  Japanese = トークン書式: xxxx-xxxx-xxxx-xxxx（ハイフンを省略しないで下さい）
-  Swedish = Token format: xxxx-xxxx-xxxx-xxxx (inkludera bindestreck)
-  Italian = Formato token: xxxx-xxxx-xxxx-xxxx (inclusi i trattini)
-  Russian = Формат токена: xxxx-xxxx-xxxx-xxxx (включая дефисы)
-  Chinese = 令牌格式：xxxx-xxxx-xxxx-xxxx（包括连字符）
-  Persian = قالب توکن: xxxx-xxxx-xxxx-xxxx (شامل خط تیره‌ها)
-  Arabic = تنسيق الرمز: xxxx-xxxx-xxxx-xxxx (بما في ذلك الشرطات)
-  German = Token-Format: xxxx-xxxx-xxxx-xxxx (einschließlich Bindestriche)
-  French = Format du jeton : xxxx-xxxx-xxxx-xxxx (tirets inclus)
-  Dutch = Tokenindeling: xxxx-xxxx-xxxx-xxxx (inclusief streepjes)
-  Finnish = Tunnuksen muoto: xxxx-xxxx-xxxx-xxxx (väliviivat mukaan lukien)
-  Spanish = Formato del token: xxxx-xxxx-xxxx-xxxx (incluidos los guiones)
+  English = Token format: xxxxx-xxxxx-xxxxx-xxxxx (including dashes)
+  Japanese = トークン書式: xxxxx-xxxxx-xxxxx-xxxxx（ハイフンを省略しないで下さい）
+  Swedish = Token format: xxxxx-xxxxx-xxxxx-xxxxx (inkludera bindestreck)
+  Italian = Formato token: xxxxx-xxxxx-xxxxx-xxxxx (inclusi i trattini)
+  Russian = Формат токена: xxxxx-xxxxx-xxxxx-xxxxx (включая дефисы)
+  Chinese = 令牌格式：xxxxx-xxxxx-xxxxx-xxxxx（包括连字符）
+  Persian = قالب توکن: xxxxx-xxxxx-xxxxx-xxxxx (شامل خط تیره‌ها)
+  Arabic = تنسيق الرمز: xxxxx-xxxxx-xxxxx-xxxxx (بما في ذلك الشرطات)
+  German = Token-Format: xxxxx-xxxxx-xxxxx-xxxxx (einschließlich Bindestriche)
+  French = Format du jeton : xxxxx-xxxxx-xxxxx-xxxxx (tirets inclus)
+  Dutch = Tokenindeling: xxxxx-xxxxx-xxxxx-xxxxx (inclusief streepjes)
+  Finnish = Tunnuksen muoto: xxxxx-xxxxx-xxxxx-xxxxx (väliviivat mukaan lukien)
+  Spanish = Formato del token: xxxxx-xxxxx-xxxxx-xxxxx (incluidos los guiones)
+  Polish = Format tokena: xxxxx-xxxxx-xxxxx-xxxxx (z myślnikami)
+  Hindi = टोकन का प्रारूप: xxxxx-xxxxx-xxxxx-xxxxx (डैश सहित)
+  Norwegian = Tokenformat: xxxxx-xxxxx-xxxxx-xxxxx (inkludert bindestreker)
+  Czech = Formát tokenu: xxxxx-xxxxx-xxxxx-xxxxx (včetně pomlček)
+  Turkish = Belirteç biçimi: xxxxx-xxxxx-xxxxx-xxxxx (kısa çizgiler dahil)
+  Danish = Tokenformat: xxxxx-xxxxx-xxxxx-xxxxx (inklusive bindestreger)
+  Serbian (Latin) = Format tokena: xxxxx-xxxxx-xxxxx-xxxxx (uključujući crtice)
+  Greek = Μορφή διακριτικού: xxxxx-xxxxx-xxxxx-xxxxx (μαζί με τις παύλες)
+  Ukrainian = Формат токена: xxxxx-xxxxx-xxxxx-xxxxx (включно з дефісами)
+  Portuguese (Brazil) = Formato do token: xxxxx-xxxxx-xxxxx-xxxxx (incluindo os hífens)
+  Hebrew = מבנה האסימון: xxxxx-xxxxx-xxxxx-xxxxx (כולל מקפים)
+  Bulgarian = Формат на токена: xxxxx-xxxxx-xxxxx-xxxxx (включително тиретата)
+  Hungarian = Tokenformátum: xxxxx-xxxxx-xxxxx-xxxxx (a kötőjelekkel együtt)
 
 TXT_UPDATE
   English = Update
@@ -1704,6 +3160,19 @@ TXT_UPDATE
   Dutch = Bijwerken
   Finnish = Päivitä
   Spanish = Actualizar
+  Polish = Aktualizuj
+  Hindi = अपडेट करें
+  Norwegian = Oppdater
+  Czech = Aktualizovat
+  Turkish = Güncelle
+  Danish = Opdatér
+  Serbian (Latin) = Ažuriraj
+  Greek = Ενημέρωση
+  Ukrainian = Оновити
+  Portuguese (Brazil) = Atualizar
+  Hebrew = עדכון
+  Bulgarian = Обновяване
+  Hungarian = Frissítés
 
 TXT_UPDATE_CHECKING
   English = Checking for updates
@@ -1719,6 +3188,19 @@ TXT_UPDATE_CHECKING
   Dutch = Controleren op updates
   Finnish = Tarkistetaan päivityksiä
   Spanish = Comprobando actualizaciones
+  Polish = Sprawdzanie aktualizacji
+  Hindi = अपडेट की जाँच हो रही है
+  Norwegian = Ser etter oppdateringer
+  Czech = Kontrola aktualizací
+  Turkish = Güncellemeler denetleniyor
+  Danish = Søger efter opdateringer
+  Serbian (Latin) = Provera ažuriranja
+  Greek = Έλεγχος για ενημερώσεις
+  Ukrainian = Перевірка оновлень
+  Portuguese (Brazil) = Verificando atualizações
+  Hebrew = בדיקת עדכונים
+  Bulgarian = Проверка за обновявания
+  Hungarian = Frissítések keresése
 
 TXT_UPDATE_NODELIST
   English = Updating node list
@@ -1734,6 +3216,19 @@ TXT_UPDATE_NODELIST
   Dutch = Nodelijst bijwerken
   Finnish = Päivitetään solmulistaa
   Spanish = Actualizando lista de nodos
+  Polish = Aktualizowanie listy węzłów
+  Hindi = नोड सूची अपडेट हो रही है
+  Norwegian = Oppdaterer nodelisten
+  Czech = Aktualizace seznamu uzlů
+  Turkish = Düğüm listesi güncelleniyor
+  Danish = Opdaterer nodelisten
+  Serbian (Latin) = Ažuriranje liste čvorova
+  Greek = Ενημέρωση λίστας κόμβων
+  Ukrainian = Оновлення списку вузлів
+  Portuguese (Brazil) = Atualizando a lista de nós
+  Hebrew = מעדכן את רשימת הצמתים
+  Bulgarian = Обновяване на списъка с възли
+  Hungarian = Csomópontlista frissítése
 
 TXT_UPDATE_NODELIST_DONE
   English = Node list update complete.
@@ -1749,6 +3244,19 @@ TXT_UPDATE_NODELIST_DONE
   Dutch = Nodelijst bijgewerkt.
   Finnish = Solmulistan päivitys valmis.
   Spanish = Actualización de la lista de nodos completada.
+  Polish = Zakończono aktualizację listy węzłów.
+  Hindi = नोड सूची का अपडेट पूरा हुआ।
+  Norwegian = Oppdatering av nodelisten fullført.
+  Czech = Aktualizace seznamu uzlů dokončena.
+  Turkish = Düğüm listesi güncellemesi tamamlandı.
+  Danish = Opdatering af nodelisten fuldført.
+  Serbian (Latin) = Ažuriranje liste čvorova je završeno.
+  Greek = Η ενημέρωση της λίστας κόμβων ολοκληρώθηκε.
+  Ukrainian = Оновлення списку вузлів завершено.
+  Portuguese (Brazil) = Atualização da lista de nós concluída.
+  Hebrew = עדכון רשימת הצמתים הושלם.
+  Bulgarian = Обновяването на списъка с възли завърши.
+  Hungarian = A csomópontlista frissítése befejeződött.
 
 TXT_UPGRADING1
   English = Now disconnect and exit this program.
@@ -1764,6 +3272,19 @@ TXT_UPGRADING1
   Dutch = Verbreek nu de verbinding en sluit dit programma af.
   Finnish = Katkaise nyt yhteys ja sulje tämä ohjelma.
   Spanish = Desconecte ahora y salga de este programa.
+  Polish = Teraz rozłącz się i zamknij ten program.
+  Hindi = अब कनेक्शन तोड़ें और इस प्रोग्राम को बंद करें।
+  Norwegian = Koble fra og avslutt programmet nå.
+  Czech = Nyní se odpojte a ukončete tento program.
+  Turkish = Şimdi bağlantıyı kesin ve bu programdan çıkın.
+  Danish = Afbryd nu forbindelsen, og afslut programmet.
+  Serbian (Latin) = Sada prekinite vezu i zatvorite ovaj program.
+  Greek = Αποσυνδεθείτε τώρα και κλείστε αυτό το πρόγραμμα.
+  Ukrainian = Тепер відключіться та закрийте цю програму.
+  Portuguese (Brazil) = Agora, desconecte-se e feche este programa.
+  Hebrew = כעת יש לנתק את החיבור ולצאת מהתוכנית.
+  Bulgarian = Сега прекъснете връзката и затворете тази програма.
+  Hungarian = Most bontsa a kapcsolatot, és lépjen ki a programból.
 
 TXT_UPGRADING2
   English = When the widget closes, the installer for the latest version will start.
@@ -1779,6 +3300,19 @@ TXT_UPGRADING2
   Dutch = Wanneer de widget sluit, wordt het installatieprogramma voor de nieuwste versie gestart.
   Finnish = Kun widget sulkeutuu, uusimman version asennusohjelma käynnistyy.
   Spanish = Cuando se cierre el widget, se iniciará el instalador de la versión más reciente.
+  Polish = Po zamknięciu klienta uruchomi się instalator najnowszej wersji.
+  Hindi = क्लाइंट बंद होने पर नवीनतम संस्करण का इंस्टॉलर शुरू होगा।
+  Norwegian = Når klienten lukkes, starter installasjonsprogrammet for nyeste versjon.
+  Czech = Po ukončení klienta se spustí instalátor nejnovější verze.
+  Turkish = İstemci kapandığında en yeni sürümün yükleyicisi başlayacak.
+  Danish = Når klienten lukkes, starter installationsprogrammet til den nyeste version.
+  Serbian (Latin) = Kada se klijent zatvori, pokrenuće se instalacioni program najnovije verzije.
+  Greek = Όταν κλείσει η εφαρμογή, θα ξεκινήσει το πρόγραμμα εγκατάστασης της πιο πρόσφατης έκδοσης.
+  Ukrainian = Після закриття клієнта запуститься інсталятор найновішої версії.
+  Portuguese (Brazil) = Quando o cliente for fechado, o instalador da versão mais recente será iniciado.
+  Hebrew = לאחר סגירת היישום, תופעל תוכנת ההתקנה של הגרסה העדכנית ביותר.
+  Bulgarian = След затварянето на клиента ще се стартира инсталаторът на най-новата версия.
+  Hungarian = A kliens bezárása után elindul a legújabb verzió telepítője.
 
 TXT_WINTUN_CLEANUP
   English = Cleaning up Wintun adapter
@@ -1794,3 +3328,16 @@ TXT_WINTUN_CLEANUP
   Dutch = Wintun-adapter opschonen
   Finnish = Siivotaan Wintun-sovitinta
   Spanish = Limpiando adaptador Wintun
+  Polish = Czyszczenie adaptera Wintun
+  Hindi = Wintun अडैप्टर की सफ़ाई हो रही है
+  Norwegian = Rydder opp i Wintun-adapteren
+  Czech = Čištění adaptéru Wintun
+  Turkish = Wintun bağdaştırıcısı temizleniyor
+  Danish = Rydder op i Wintun-adapteren
+  Serbian (Latin) = Čišćenje Wintun adaptera
+  Greek = Εκκαθάριση προσαρμογέα Wintun
+  Ukrainian = Очищення адаптера Wintun
+  Portuguese (Brazil) = Limpando o adaptador Wintun
+  Hebrew = מנקה את מתאם Wintun
+  Bulgarian = Почистване на адаптера Wintun
+  Hungarian = Wintun-adapter tisztítása

@@ -37,8 +37,19 @@ sub build_main_window {
     my $token_hash_regex  = $args{token_hash_regex}  // '';
 
     $ui->{mainwin}->{frame}->{1} = $ui->{mainwin}->{mw}->new_ttk__frame(-relief => "flat");
-    $ui->{mainwin}->{world_img} = $ui->{mainwin}->{frame}->{1}->new_ttk__label(-anchor => "center", -justify => "center", -image => 'mainicon', -compound => 'top', -text => "Server:\n\nToken:", -font => "logo_font");
-    $ui->{mainwin}->{error_img} = $ui->{mainwin}->{frame}->{1}->new_ttk__label(-anchor => "center", -justify => "center", -image => 'erroricon', -compound => 'top', -text => "Server:\n\nToken:", -font => "logo_font");
+    $ui->{mainwin}->{world_img} = $ui->{mainwin}->{frame}->{1}->new_ttk__label(
+        -anchor   => 'center',
+        -image    => 'mainicon',
+        -compound => 'image',
+        -padding  => 0,
+    );
+
+    $ui->{mainwin}->{error_img} = $ui->{mainwin}->{frame}->{1}->new_ttk__label(
+        -anchor   => 'center',
+        -image    => 'erroricon',
+        -compound => 'image',
+        -padding  => 0,
+    );
     $ui->{mainwin}->{top_lbl} = $ui->{mainwin}->{frame}->{1}->new_tk__text();
     $ui->{mainwin}->{top_lbl}->tag(qw/configure link1 -foreground blue -underline 1/);
     $ui->{mainwin}->{top_lbl}->tag(qw/configure link2 -foreground blue -underline 1/);
@@ -57,8 +68,13 @@ sub build_main_window {
     $ui->{mainwin}->{top_lbl}->insert('insert', $L->{$lang}{TXT_MAINWINDOW5} . " ");
     $ui->{mainwin}->{top_lbl}->insert('insert', $L->{$lang}{TXT_HERE}, 'link3');
     $ui->{mainwin}->{top_lbl}->insert('insert', ".\n");
-    $ui->{mainwin}->{top_lbl}->configure(-width => 55, -height => 10, -borderwidth => 0, -state=> 'disabled', -font => "TkTextFont", -cursor => 'arrow', -wrap => 'none', -background => 'SystemButtonFace', -selectbackground => 'SystemButtonFace', -selectforeground => "black");
-    $ui->{mainwin}->{frame}->{2} = $ui->{mainwin}->{mw}->new_ttk__frame(-relief => "flat");
+    $ui->{mainwin}->{top_lbl}->configure(-width => 55, -height => 6, -borderwidth => 0, -state=> 'disabled', -font => "TkTextFont", -cursor => 'arrow', -wrap => 'word', -background => 'SystemButtonFace', -selectbackground => 'SystemButtonFace', -selectforeground => "black");
+    $ui->{mainwin}->{frame}->{2} = $ui->{mainwin}->{frame}->{1}->new_ttk__frame(-relief => "flat");
+	my $f2 = $ui->{mainwin}->{frame}->{2};
+
+    $ui->{mainwin}->{server_lbl} = $f2->new_ttk__label(-text => 'Server:', -font => 'logo_font', -anchor => 'e');
+    $ui->{mainwin}->{token_lbl} = $f2->new_ttk__label(-text => 'Token:', -font => 'logo_font', -anchor => 'e');
+
     # tk entry here instead of ttk so that we can use -borderwidth and -relief
     $ui->{mainwin}->{token_entry} = $ui->{mainwin}->{frame}->{2}->new_tk__entry(-textvariable => \$state->{connect}->{token}, -width => 35, -font => "token_font", -state => "normal", -borderwidth => 1, -relief => "solid", -show => '*',);
 	install_token_focus_clearer($state, $ui);
@@ -140,19 +156,18 @@ sub build_main_window {
         -default_text => $L->{$lang}{TXT_DEFAULT_SERVER},
     );
 
-    $ui->{mainwin}->{server_picker}->g_grid(
+	$ui->{mainwin}->{server_picker}->g_grid(
         -row    => 0,
-        -column => 0,
-        -sticky => 'w',
+        -column => 1,
+        -sticky => 'we',
         -padx   => 4,
-        -pady   => 4,
+        -pady   => 2,
     );
 
-
-    $ui->{mainwin}->{frame}->{3} = $ui->{mainwin}->{mw}->new_ttk__frame(-relief => "flat");
+    $ui->{mainwin}->{frame}->{3} = $ui->{mainwin}->{frame}->{1}->new_ttk__frame(-relief => "flat");
     $ui->{mainwin}->{connect_btn} = $ui->{mainwin}->{frame}->{3}->new_ttk__button(-text => "\n" . $L->{$lang}{TXT_CONNECT} . "\n", -command => $do_connect);
     $ui->{mainwin}->{options_btn} = $ui->{mainwin}->{frame}->{3}->new_ttk__button(-text => $L->{$lang}{TXT_OPTIONS}, -command => $do_options);
-    $ui->{mainwin}->{exit_btn} = $ui->{mainwin}->{mw}->new_ttk__button(-text => $L->{$lang}{TXT_EXIT}, -command => $do_exit);
+
     $ui->{mainwin}->{save_token_check} = $ui->{mainwin}->{frame}->{2}->new_ttk__checkbutton(-text => $L->{$lang}{TXT_SAVE}, -variable => \$state->{connect}->{save_token}, -onvalue => "on", -offvalue => "off");
     if ($state->{connect}->{token}) {
      $state->{connect}->{save_token} = "on";
@@ -160,7 +175,22 @@ sub build_main_window {
     $ui->{mainwin}->{pbar_frame} = $ui->{mainwin}->{mw}->new_ttk__frame(-padding => "3 0 0 0", -relief => "flat");
     $ui->{mainwin}->{pbar} = $ui->{mainwin}->{pbar_frame}->new_ttk__progressbar(-orient => "horizontal", -length => 100, -mode => "determinate", -variable => \$state->{runtime}->{pbar} );
     $ui->{mainwin}->{pbar}->g_grid (-column => 0, -row => 0, -sticky => "we");
-    $ui->{mainwin}->{status_lbl} = $ui->{mainwin}->{mw}->new_ttk__label(-textvariable => \$state->{runtime}->{status_text}, -padding => "0 0 0 0", -relief => "sunken", -width => 28, -anchor => "w");
+    
+	$ui->{mainwin}->{status_frame} = $ui->{mainwin}->{mw}->new_ttk__frame(-relief => 'flat');
+	
+	$ui->{mainwin}->{exit_btn} = $ui->{mainwin}->{status_frame}->new_ttk__button(
+        -text    => $L->{$lang}{TXT_EXIT},
+        -command => $do_exit,
+    );
+
+    $ui->{mainwin}->{status_lbl} = $ui->{mainwin}->{status_frame}->new_ttk__label(
+        -textvariable => \$state->{runtime}->{status_text},
+        -padding      => '2 0 2 0',
+        -relief       => 'sunken',
+        -width        => 1,
+        -anchor       => 'w',
+    );
+	
     $ui->{mainwin}->{frame}->{4} = $ui->{mainwin}->{mw}->new_ttk__frame(-relief => "flat");
     
 	$ui->{mainwin}->{logbox} = $ui->{mainwin}->{frame}->{4}->new_tk__text(
@@ -355,28 +385,109 @@ sub build_main_window {
 
 	    $callbacks->{do_exit}->();
 	});
-    $ui->{mainwin}->{frame}->{1}->g_grid(-column => 0, -row => 0);
-    $ui->{mainwin}->{world_img}->g_grid(-column => 0, -row => 0);
-    $ui->{mainwin}->{lang_img}->g_grid(-column => 2, -row => 0, -sticky => "n", -columnspan => 5);
-    $ui->{mainwin}->{top_lbl}->g_grid(-column => 1, -row => 0);
-    $ui->{mainwin}->{frame}->{2}->g_grid(-column => 0, -row => 0, -sticky => "s");
-    $ui->{mainwin}->{token_entry}->g_grid(-column => 0, -row => 3);
-    $ui->{mainwin}->{save_token_check}->g_grid(-column => 4, -row => 3, -sticky => "w");
-    $ui->{mainwin}->{frame}->{3}->g_grid(-column => 0, -row => 0, -sticky => "se");
-    $ui->{mainwin}->{pbar_frame}->g_grid(-column => 0, -row => 2, -sticky => "we");
-    $ui->{mainwin}->{status_lbl}->g_grid(-column => 0, -row => 1, -sticky => "w");
-    $ui->{mainwin}->{options_btn}->g_grid(-column => 1, -row => 1, -sticky => "e");
-    $ui->{mainwin}->{connect_btn}->g_grid(-column => 1, -row => 2, -sticky => "nswe");
-    $ui->{mainwin}->{exit_btn}->g_grid(-column => 0, -row => 1, -sticky => "e");
+    my $m = $ui->{mainwin};
 
+    # Header
+    $m->{frame}->{1}->g_grid(
+        -column => 0, -row => 0, -sticky => 'we'
+    );
+
+    $m->{world_img}->g_grid(
+        -column => 0,
+        -row    => 0,
+        -sticky => 'n',
+    );
+
+    $m->{top_lbl}->g_grid(
+        -column => 1,
+        -row    => 0,
+        -sticky => 'nwe',
+    );
+
+    $m->{lang_img}->g_grid(
+        -column => 2, -row => 0, -sticky => 'ne'
+    );
+
+    # Connection controls
+    $m->{frame}->{2}->g_grid(
+        -column => 0, -row => 1,
+        -columnspan => 2, -sticky => 'we'
+    );
+
+    $m->{server_lbl}->g_grid(
+        -column => 0, -row => 0,
+        -sticky => 'e', -padx => 4
+    );
+
+    $m->{token_lbl}->g_grid(
+        -column => 0, -row => 3,
+        -sticky => 'e', -padx => 4
+    );
+
+    $m->{token_entry}->g_grid(
+        -column => 1, -row => 3,
+        -sticky => 'we', -padx => 4
+    );
+
+    $m->{save_token_check}->g_grid(
+        -column => 2, -row => 3,
+        -sticky => 'w', -padx => 4
+    );
+
+    # Buttons
+    $m->{frame}->{3}->g_grid(
+        -column => 2, -row => 1,
+        -sticky => 'nsew'
+    );
+
+    $m->{options_btn}->g_grid(
+        -column => 0, -row => 0, -sticky => 'we'
+    );
+
+    $m->{connect_btn}->g_grid(
+        -column => 0, -row => 1, -sticky => 'nsew'
+    );
+
+    # Allow natural horizontal expansion
+    $m->{mw}->g_grid_columnconfigure(0, -weight => 1);
+    $m->{frame}->{1}->g_grid_columnconfigure(1, -weight => 1);
+    $m->{frame}->{2}->g_grid_columnconfigure(1, -weight => 1);
+    $m->{frame}->{3}->g_grid_columnconfigure(0, -weight => 1);
+    $m->{frame}->{3}->g_grid_rowconfigure(1, -weight => 1);
+
+    # Status and progress
+    $m->{pbar_frame}->g_grid(
+        -column => 0, -row => 2, -sticky => 'we'
+    );
+
+    $m->{pbar_frame}->g_grid_columnconfigure(0, -weight => 1);
+
+    $m->{status_frame}->g_grid(
+        -column => 0,
+        -row    => 1,
+        -sticky => 'we',
+    );
+
+    $m->{status_frame}->g_grid_columnconfigure(0, -weight => 1);
+
+    $m->{status_lbl}->g_grid(
+        -column => 0,
+        -row    => 0,
+        -sticky => 'we',
+        -padx   => 2,
+    );
+
+    $m->{exit_btn}->g_grid(
+        -column => 1,
+        -row    => 0,
+        -sticky => 'e',
+        -padx   => 2,
+    );
     Tkx::update('idletasks');
+	
     my $width  = Tkx::winfo('reqwidth',  $ui->{mainwin}->{mw});
     my $height = Tkx::winfo('reqheight', $ui->{mainwin}->{mw});
     my $fullheight = $height * 2;
-    eval {
-        $ui->{mainwin}->{pbar}->configure(-length => $width);
-        $ui->{mainwin}->{status_lbl}->configure(-width => ($width / 60));
-    };
     # Options notebook is sized from its actual tab contents in client.pl.
     # Do not force the old 465x230 size here; that clipped the Advanced tab on
     # some small Windows displays.

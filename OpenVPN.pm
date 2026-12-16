@@ -432,31 +432,24 @@ sub do_connect {
         $state->{runtime}->{clear_ipv6_block_rule_cb} = $clear_ipv6_block_rule;
     }
 
+    my $mode_before_connect = $state->{runtime}->{exit_btn_mode} // 'exit';
+    return 0 unless $mode_before_connect eq 'exit';
+
     _normalize_transport_state_for_connect($state);
 
-    my $mode_before_connect = $state->{runtime}->{exit_btn_mode} // 'exit';
-    return 0 if $mode_before_connect =~ /^(?:preparing|abort|aborting|disconnecting)$/;
-
-    # Make the UI react immediately to the Connect click before DNS/route,
-    # firewall, TAP, or tunnel-prep work pumps the Tk event loop.  Abort is
-    # enabled only after the short pre-launch critical section is over.
-    $state->{runtime}->{connect_attempt_id} = ($state->{runtime}->{connect_attempt_id} // 0) + 1;
+    # Initialize the new attempt and lock the UI before any Tk event pump.
+    # Abort is enabled only after OpenVPN has been launched and registered.
+    my $attempt_id = ++$state->{runtime}->{connect_attempt_id};
     $state->{runtime}->{stop} = 0;
-    $state->{runtime}->{exit_btn_mode} = 'preparing';
-    eval {
-        $ui->{mainwin}->{connect_btn}->configure(-state => 'disabled') if $ui->{mainwin}->{connect_btn};
-        $ui->{mainwin}->{options_btn}->configure(-state => 'disabled') if $ui->{mainwin}->{options_btn};
-        $ui->{mainwin}->{server_picker}->configure(-state => 'disabled') if $ui->{mainwin}->{server_picker};
-        $ui->{mainwin}->{exit_btn}->configure(
-            -text  => $L->{$lang}{TXT_ABORT},
-            -state => 'disabled',
-        ) if $ui->{mainwin}->{exit_btn};
-        1;
-    };
+    delete $state->{runtime}->{tunnel_start_ui_locked};
+    _set_ui_connecting_state($state, $ui, $L);
+    $delete_logbox_text_line->($L->{$lang}{TXT_ABORT});
+    $delete_logbox_text_line->($L->{$lang}{TXT_DISCONNECTED});
+    $delete_logbox_text_line->($L->{$lang}{TXT_CONNECTED});
+
     _ui_pump();
 
     $show_logbox->() if $show_logbox;
-    _set_ui_connecting_state($state, $ui, $L);
     $state->{runtime}->{stop_world_spinner} = 0;
     $start_world_icon_spinner->($state, $ui);
     $state->{runtime}->{status_text} = "Preparing connection...";
@@ -466,6 +459,15 @@ sub do_connect {
     $state->{runtime}->{pbar_seen} = {};
     _set_pbar_target($state, $ui, 3);
     _ui_pump();
+	
+	my $attempt_alive = sub {
+        return 1 if _connect_attempt_alive($state, $attempt_id);
+
+        alarm(0);
+        return 0;
+    };
+
+    return 0 unless $attempt_alive->();
 
     $update_selected_remote_endpoints->(
         $state,
@@ -474,6 +476,8 @@ sub do_connect {
     );
 
     $refresh_ui_from_state->($state, $ui);
+	
+	return 0 unless $attempt_alive->();
 
     if ($refresh_ipv6_block_rule_for_connect
         && (($state->{security}->{killswitch_enabled} // 'off') ne 'on')) {
@@ -488,6 +492,8 @@ sub do_connect {
             return 0;
         }
     }
+	
+	return 0 unless $attempt_alive->();
 
 
     if ($remove_ipv6_routes && (($state->{security}->{no_ipv6} // 'off') eq 'on')) {
@@ -495,6 +501,8 @@ sub do_connect {
         _ui_pump();
         $remove_ipv6_routes->(wait => 1);
     }
+	
+	return 0 unless $attempt_alive->();
 
     # From this point through killswitch refresh/helper cleanup we pump Tk, so
     # disable the main actions before any long operation can re-enter Connect.
@@ -520,6 +528,8 @@ sub do_connect {
             return 0;
         }
     }
+	
+	return 0 unless $attempt_alive->();
 
     if ($prepare_local_tunnel_start) {
         $state->{runtime}->{status_text} = "Cleaning tunnel helpers...";
@@ -529,20 +539,8 @@ sub do_connect {
             return 0;
         }
     }
-
-    $state->{runtime}->{stop} = 0;
-    $state->{runtime}->{exit_btn_mode} = 'abort';
 	
-	$delete_logbox_text_line->($L->{$lang}{TXT_ABORT});
-    $delete_logbox_text_line->($L->{$lang}{TXT_DISCONNECTED});
-    $delete_logbox_text_line->($L->{$lang}{TXT_CONNECTED});
-
-	$ui->{mainwin}->{exit_btn}->configure(
-        -text  => $L->{$state->{app}->{lang}}{TXT_ABORT},
-        -state => 'normal',
-    );
-	
-    _ui_pump();
+	return 0 unless $attempt_alive->();
 
     $SIG{ALRM} = sub {
         _recon(
@@ -609,9 +607,13 @@ sub do_connect {
         config_path  => $state->{app}->{generated_ovpn_file} || '..\\user\\session.ovpn',
         log_path     => '..\\bin\\openvpn.log',
     };
-
+	
+    return 0 unless $attempt_alive->();
+	
     if ($launch->{mode} eq 'direct_tap') {
         my $tap_ok = $ensure_tap_adapter ? $ensure_tap_adapter->() : 1;
+		
+		return 0 unless $attempt_alive->();
 
         if (!$tap_ok) {
             $do_error->(
@@ -636,6 +638,8 @@ sub do_connect {
 	
 	if (($state->{transport}->{ssh_enabled} // 'off') eq 'on') {
     	my $ssh_ok = $start_ssh_tunnel ? $start_ssh_tunnel->() : 0;
+		
+		return 0 unless $attempt_alive->();
 
     	if (!$ssh_ok) {
 
@@ -669,6 +673,8 @@ sub do_connect {
 
             1;
         };
+		
+		return 0 unless $attempt_alive->();
 
         if (!$conf_ok) {
             _reset_ui_disconnected_state($state, $ui, $L);
@@ -698,13 +704,18 @@ sub do_connect {
             return 0;
         }
     }
+	
+	return 0 unless $attempt_alive->();
 
     $state->{runtime}->{status_text} = $L->{$lang}{TXT_CONNECTING} . "...";
     _ui_pump();
+	
+	return 0 unless $attempt_alive->();
 
 	Tkx::after(100, sub {
-	    system(1, "netsh interface ipv6 set privacy state=disabled");
-	});
+        return unless _connect_attempt_alive($state, $attempt_id);
+        system(1, "netsh interface ipv6 set privacy state=disabled");
+    });
 
     if ($launch->{mode} eq 'direct_tap') {
         my $cmd = qq("$state->{app}->{ovpn_exe}" --config "$launch->{config_path}");
@@ -738,7 +749,6 @@ sub do_connect {
 
     $state->{runtime}->{openvpn_log_path} = $launch->{log_path};
     $state->{runtime}->{openvpn_log_pos}  = 0;
-    $state->{runtime}->{stop}             = 0;
 
     $state->{runtime}->{pbar} = $state->{runtime}->{pbar} // 0;
     $state->{runtime}->{pbar_target} = $state->{runtime}->{pbar_target} // 0;
@@ -831,6 +841,16 @@ sub do_connect {
     ];
 
     alarm(0);
+
+    delete $state->{runtime}->{tunnel_start_ui_locked};
+
+    $state->{runtime}->{exit_btn_mode} = 'abort';
+
+    $ui->{mainwin}->{exit_btn}->configure(
+        -text  => $L->{$state->{app}->{lang}}{TXT_ABORT},
+        -state => 'normal',
+    );
+
     return 1;
 }
 
@@ -856,7 +876,12 @@ sub watch_logbox {
 	my $on_openvpn_connected = $args{on_openvpn_connected} or die "watch_logbox: missing on_openvpn_connected callback";
 
     my $lang = $state->{app}->{lang};
+    my $attempt_id = $state->{runtime}->{connect_attempt_id} // 0;
 
+    return 0 unless _connect_attempt_alive($state, $attempt_id);
+
+    return 0 if (($state->{runtime}->{exit_btn_mode} // '') eq 'preparing');
+	
     my $processed = 0;
     my $max_lines_per_tick = 25;
 
@@ -869,6 +894,7 @@ sub watch_logbox {
         $processed++;
 
         $append_log_line->($ui, $ovpnline);
+		return 0 unless _connect_attempt_alive($state, $attempt_id);
 
         for my $event (@{ $state->{runtime}->{pbar_events} || [] }) {
             next unless defined $event->{key};
@@ -997,7 +1023,7 @@ sub watch_logbox {
                 return -1;
             }
 
-            my $success_attempt_id = $state->{runtime}->{connect_attempt_id} // 0;
+            my $success_attempt_id = $attempt_id;
 
             $on_openvpn_connected->(
                 source     => 'log',
@@ -1084,14 +1110,23 @@ sub _set_ui_connecting_state {
     my ($state, $ui, $L) = @_;
     my $lang = $state->{app}->{lang};
 
-    $state->{runtime}->{exit_btn_mode} = 'abort';
+    $state->{runtime}->{exit_btn_mode} = 'preparing';
 
-    $ui->{mainwin}->{connect_btn}->configure(-state => "disabled");
-    $ui->{mainwin}->{options_btn}->configure(-state => "disabled");
-    $ui->{mainwin}->{server_picker}->configure(-state => "disabled");
+    $ui->{mainwin}->{connect_btn}->configure(
+        -state => 'disabled'
+    );
+
+    $ui->{mainwin}->{options_btn}->configure(
+        -state => 'disabled'
+    );
+
+    $ui->{mainwin}->{server_picker}->configure(
+        -state => 'disabled'
+    );
+
     $ui->{mainwin}->{exit_btn}->configure(
         -text  => $L->{$lang}{TXT_ABORT},
-        -state => "normal",
+        -state => 'disabled',
     );
 }
 
@@ -1113,7 +1148,14 @@ sub _reset_ui_disconnected_state {
 	$state->{runtime}->{pbar_seen} = {};
     $state->{runtime}->{exit_btn_mode} = 'exit';
 
-    $ui->{mainwin}->{exit_btn}->configure(-text => $L->{$lang}{TXT_EXIT});
+    $state->{runtime}->{stop} = 1;
+
+    delete $state->{runtime}->{tunnel_start_ui_locked};
+
+    $ui->{mainwin}->{exit_btn}->configure(
+        -text  => $L->{$lang}{TXT_EXIT},
+        -state => 'normal',
+    );
     $ui->{mainwin}->{connect_btn}->configure(-state => "normal");
     $ui->{mainwin}->{options_btn}->configure(-state => "normal");
     $ui->{mainwin}->{server_picker}->configure(-state => "readonly");
@@ -1709,19 +1751,11 @@ sub write_xray_config {
             {
                 protocol => 'vless',
                 settings => {
-                    vnext => [
-                        {
-                            address => $remote_addr,
-                            port    => 0 + $remote_port,
-                            users   => [
-                                {
-                                    id         => $xray_uuid,
-                                    encryption => 'none',
-                                    flow       => 'xtls-rprx-vision-udp443',
-                                },
-                            ],
-                        },
-                    ],
+                    address => $remote_addr,
+                    port    => 0 + $remote_port,
+                    id      => $xray_uuid,
+                    encryption => 'none',
+                    flow       => 'xtls-rprx-vision-udp443'
                 },
                 streamSettings => {
                     network  => 'tcp',

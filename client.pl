@@ -1,7 +1,7 @@
 #!/usr/bin/perl
 our $VERSION;
 BEGIN {
-    $VERSION = "4.05";
+    $VERSION = "4.06";
 	# Set version-specific PAR cache folder to ensure updates don't run old code
     $ENV{PAR_GLOBAL_TEMP} = 1 unless defined $ENV{PAR_GLOBAL_TEMP};
     $ENV{PAR_CACHE_ID} = "cswidget_v${VERSION}" unless defined $ENV{PAR_CACHE_ID};
@@ -385,6 +385,15 @@ sub language_override_from_argv {
 }
 
 my $language_override = language_override_from_argv(\@ARGV);
+my %language_aliases = (
+    SerbianLatin        => 'Serbian (Latin)',
+    BrazilianPortuguese => 'Portuguese (Brazil)',
+);
+
+if (defined $language_override) {
+    $language_override =
+        $language_aliases{$language_override} // $language_override;
+}
 my @config_argv = defined($language_override) ? ('/LANG', $language_override) : @ARGV;
 
 load_config(
@@ -636,6 +645,9 @@ sub apply_language_to_ui {
         if ($mode eq 'disconnect') {
             $state->{runtime}->{status_text} = $L->{$lang}{TXT_CONNECTED};
         }
+		elsif ($mode eq 'preparing') {
+            # Preserve the current preparation status.
+        }
         elsif ($mode eq 'abort') {
             # Connecting in progress. Do NOT add/replace an Abort log line here.
             $state->{runtime}->{status_text} = $L->{$lang}{TXT_CONNECTING} . "...";
@@ -721,7 +733,12 @@ sub apply_language_to_ui {
 	warn $@ if $@;
     
 	$state->{app}->{prev_lang} = $lang;    
-	Tkx::update("idletasks");
+	Tkx::update('idletasks');
+
+    # Return to Tk's naturally requested geometry.
+    $ui->{mainwin}->{mw}->g_wm_geometry('');
+
+    Tkx::update('idletasks');
 }
 
 sub hidewin {
@@ -828,14 +845,16 @@ sub start_world_icon_spinner {
     $tick = sub {
         return unless $state->{runtime}->{world_spinner_active};
         return unless (($state->{runtime}->{world_spinner_seq} // 0) == $seq);
-        return unless (($state->{runtime}->{exit_btn_mode} // '') eq 'abort');
+        return unless (($state->{runtime}->{exit_btn_mode} // '') =~ /^(?:preparing|abort)$/);
 
-        # existing image-frame update here
+        my $frame = $state->{runtime}->{world_spinner_frame} || 1;
+        $ui->{mainwin}->{world_img}->configure(-image => "b$frame");
+        $state->{runtime}->{world_spinner_frame} = ($frame % 6) + 1;
 
-        Tkx::after(150, $tick);
+        Tkx::after(80, $tick);
     };
 
-    Tkx::after(150, $tick);
+    Tkx::after(80, $tick);
 }
 
 sub _world_icon_spinner_tick {
@@ -880,7 +899,7 @@ sub sync_exit_button {
     if ($mode eq 'abort') {
         $ui->{mainwin}->{exit_btn}->configure(
             -text  => $L->{$lang}{TXT_ABORT},
-            -state => 'normal',
+            -state => ( $state->{runtime}->{tunnel_start_ui_locked} ? 'disabled' : 'normal' ),
         );
     }
     elsif ($mode eq 'preparing') {
@@ -913,7 +932,11 @@ sub sync_exit_button {
 sub do_exit {
     my $mode = $state->{runtime}->{exit_btn_mode} // 'exit';
 
+    # Do not re-enter connection setup or cleanup.
+    return 0 if $mode =~ /^(?:preparing|aborting|disconnecting)$/;
+
     if ($mode eq 'abort') {
+        return 0 if $state->{runtime}->{tunnel_start_ui_locked};
         return do_abort_connect();
     }
 
@@ -925,6 +948,11 @@ sub do_exit {
 }
 
 sub do_abort_connect {
+    return 0 unless
+        (($state->{runtime}->{exit_btn_mode} // '') eq 'abort');
+    return 0 if $state->{runtime}->{tunnel_start_ui_locked};
+    alarm(0);
+	
     my $lang = $state->{app}->{lang} || 'English';
 
     $state->{runtime}->{connect_attempt_id} = ($state->{runtime}->{connect_attempt_id} // 0) + 1;
@@ -4388,7 +4416,8 @@ sub show_logbox {
     my $x = int((Tkx::winfo('screenwidth',  $ui->{mainwin}->{mw}) - $w) / 2);
     my $y = int((Tkx::winfo('screenheight', $ui->{mainwin}->{mw}) - $h) / 2);
 
-    $ui->{mainwin}->{mw}->g_wm_geometry("${w}x${h}+$x+$y");
+    $ui->{mainwin}->{mw}->g_wm_geometry('');
+    $ui->{mainwin}->{mw}->g_wm_geometry("+$x+$y");
 
     _ui_pump();
 }

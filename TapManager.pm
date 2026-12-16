@@ -496,25 +496,27 @@ sub _enable_interface {
 
     $guid = _normalize_guid($guid);
 
-    my @cmds;
+    return 0 unless $guid =~
+        /\A[0-9A-F]{8}(?:-[0-9A-F]{4}){3}-[0-9A-F]{12}\z/;
 
-    if (length $guid) {
-        # Use WMI first because it targets the adapter by GUID and avoids
-        # parsing/localized adapter names such as Chinese "Local Area Connection".
-        push @cmds, qq(wmic path win32_networkadapter where "GUID='$guid'" call enable);
-    }
+    my $ps =
+        q~$ErrorActionPreference = 'Stop'; ~ .
+        q~$a = @(Get-WmiObject -Class Win32_NetworkAdapter | ~ .
+        q~Where-Object { $_.GUID -eq '~ .
+        "{$guid}" .
+        q~' }); ~ .
+        q~if ($a.Count -ne 1) { exit 1 }; ~ .
+        q~if ($a[0].NetEnabled -eq $true) { exit 0 }; ~ .
+        q~$r = $a[0].Enable(); ~ .
+        q~if ($null -ne $r -and $r.ReturnValue -eq 0) { exit 0 }; ~ .
+        q~exit 1~;
 
-    if (defined $name && length $name) {
-        push @cmds, qq(netsh interface set interface name="$name" admin=enabled);
-        push @cmds, qq(netsh interface set interface "$name" enabled);
-    }
+    my $cmd =
+        qq(powershell.exe -NoLogo -NoProfile -NonInteractive -Command "$ps");
 
-    for my $cmd (@cmds) {
-        _dbg("running: $cmd");
-        return 1 if _run_wait_tk($cmd, 15000);
-    }
+    _dbg("Enabling TAP adapter by GUID: $guid");
 
-    return 0;
+    return _run_wait_tk($cmd, 15000) ? 1 : 0;
 }
 
 sub _rename_interface_by_guid {
